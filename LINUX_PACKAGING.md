@@ -349,3 +349,53 @@ tool/docker/build.sh --target kylin --arch arm64   # 在 x86_64 机器上
 ```
 
 实测成本：原生 arm64 构建约 5 分钟，模拟下预计 20~40 分钟。日常发版仍建议两种架构原生并行。
+
+## 14. 通用 Linux 包（标准 deb + tar.gz + AppImage，Docker 跨架构构建）
+
+商店变体（第 11 节）之外，如果只是要「官网/内网直接分发」的通用包，用：
+
+```bash
+# 架构默认取宿主机；Apple Silicon（arm64）与 x86_64 都是原生构建（同架构容器，无 QEMU）
+tool/docker/build_generic.sh
+tool/docker/build_generic.sh --arch arm64          # 显式指定
+tool/docker/build_generic.sh --deb-only            # 只出 deb + tar.gz
+tool/docker/build_generic.sh --appimage-only       # 只出 AppImage
+tool/docker/build_generic.sh --rebuild             # 强制重建构建镜像
+```
+
+- 构建镜像：复用 `tool/docker/Dockerfile`，基础镜像 **debian:10**（glibc 2.28），
+  产物可在 Ubuntu 20.04+ / Debian 11+ / 麒麟 V10 / 统信 UOS 20 上直接安装；
+  Dockerfile 内置 arm64 自举（换 arm64 Dart SDK + `flutter precache --linux`），
+  **不需要在 x86 上跑 QEMU**；
+- 容器里已装 Flutter / CMake 3.29 / GTK 开发包，宿主机不需要任何 Linux 工具链
+  （macOS/Apple Silicon 上也能出 arm64 Linux 包）；
+- 产物：
+  - `dist/cn.wildfirechat.lanchat_<version>-<build>_<arch>.deb`（standard 布局，`dpkg -i` 可装）
+  - `dist/WFLanChat-<version>-linux-<arch>.tar.gz`（免安装解压即用）
+  - `dist/WFLanChat-<version>-linux-<arch>.AppImage`
+- AppImage 由 `tool/build_appimage.sh` 生成，脚本已支持 **x86_64 / arm64 自适应**：
+  按宿主 `uname -m` 选 `build/linux/{x64|arm64}` 产物、自动下载对应架构的 `appimagetool`，
+  并在无 FUSE 的容器里用 `APPIMAGE_EXTRACT_AND_RUN=1` 打包。
+- 注意：容器内 Flutter 版本（3.47.9）与宿主机（3.47.5）不同，`flutter pub get`
+  可能改写 `pubspec.lock`，脚本会在构建后自动恢复，保持仓库干净。
+
+### 14.1 实测记录（Apple Silicon / arm64 原生构建，Docker）
+
+- 构建镜像：`wflan-linux-builder:arm64`（debian:10 + Flutter 3.47.9 + CMake 3.29.6 + GTK 开发包，约 2.5 GB）；
+- 容器内以 **arm64 原生** 编译（无 QEMU），产物：
+
+| 产物 | 架构 | 大小 | 说明 |
+|---|---|---|---|
+| `dist/cn.wildfirechat.lanchat_1.0.1-7_arm64.deb` | arm64 | ~50 MB | 标准布局，`/opt/apps/<appid>/` + `/usr/share/{applications,icons,doc}`，Depends 由 dpkg-shlibdeps 实算（glibc ≥ 2.28） |
+| `dist/WFLanChat-1.0.1-7-linux-arm64.tar.gz` | arm64 | ~71 MB | 解压即用（含 flameshot 截图工具） |
+| `dist/WFLanChat-1.0.1-linux-arm64.AppImage` | arm64 | ~71 MB | `--appimage-extract` 校验 AppRun/desktop/icon 齐全，`file` 显示 ELF aarch64 |
+
+- 校验：deb 解包后的 `wflanchat` 为 ELF 64-bit ARM aarch64，容器内 `ldd` 无缺失库；
+  AppImage 解包后 `squashfs-root/wflanchat` 同为 aarch64。
+- 构建耗时：首次构建镜像约 6~10 分钟（apt + Flutter SDK + CMake），之后每次编译约 3~5 分钟。
+- **网络受限时**（GitHub / pub / Flutter 源不可直连）全部走环境变量，不写死任何地址：
+  - `GITHUB_PROXY=<GitHub 镜像前缀>`（如公共 GitHub 加速站）
+  - `FLUTTER_STORAGE_BASE_URL` / `PUB_HOSTED_URL` / `DART_SDK_BASE_URL`（Flutter/pub 镜像）
+  - `HTTP_PROXY` / `HTTPS_PROXY` / `NO_PROXY`（标准代理；容器需能访问到该代理地址）
+- 注意：`flameshot` 截图工具来自本机 `native_tools/linux/`（该目录不随仓库分发），
+  没有时打出的包不含内置截图工具，其余功能不受影响。

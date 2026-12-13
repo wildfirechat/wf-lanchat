@@ -50,7 +50,7 @@ die()  { printf '\033[1;31m[deb]\033[0m %s\n' "$*" >&2; exit 1; }
 
 case "$VARIANT" in
   generic|uos|kylin) ;;
-  *) die "未知变体：$VARIANT（可选 generic/uos/kylin）" ;;
+  *) die "未知变体：${VARIANT}（可选 generic/uos/kylin）" ;;
 esac
 
 # ---------------------------------------------------------------- 环境检查

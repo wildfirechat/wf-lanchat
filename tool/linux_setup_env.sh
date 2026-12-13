@@ -107,7 +107,7 @@ if [[ "$DO_APT" == "1" ]]; then
     # 逐个装，某个包在当前发行版不存在时不至于整批失败
     for p in "${APT_PKGS[@]}"; do
       $SUDO apt-get install -y --no-install-recommends "$p" >/dev/null 2>&1 || \
-        warn "跳过：$p（当前源中不存在或无权限）"
+        warn "跳过：${p}（当前源中不存在或无权限）"
     done
   else
     warn "未找到 apt-get，请手动安装 GTK3/clang/cmake/ninja 等构建依赖"

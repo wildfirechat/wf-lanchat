@@ -61,6 +61,9 @@ RUN set -eux; \
     rm -rf /var/lib/apt/lists/*
 
 # ---------------------------------------------------------------- 3. CMake >= 3.18
+# GitHub Releases 在国内部分网络下不可直连，可通过 --build-arg 换官方源，例如：
+#   --build-arg CMAKE_BASE_URL=https://cmake.org/files/v3.29
+ARG CMAKE_BASE_URL=""
 RUN set -eux; \
     arch="$(dpkg --print-architecture)"; \
     case "$arch" in \
@@ -68,22 +71,35 @@ RUN set -eux; \
       arm64) cm_arch=aarch64 ;; \
       *) echo "unsupported arch: $arch" >&2; exit 1 ;; \
     esac; \
+    base="${CMAKE_BASE_URL:-https://github.com/Kitware/CMake/releases/download/v${CMAKE_VERSION}}"; \
     curl -fsSL -o /tmp/cmake.tar.gz \
-      "https://github.com/Kitware/CMake/releases/download/v${CMAKE_VERSION}/cmake-${CMAKE_VERSION}-linux-${cm_arch}.tar.gz"; \
+      "${base}/cmake-${CMAKE_VERSION}-linux-${cm_arch}.tar.gz"; \
     tar -xzf /tmp/cmake.tar.gz -C /opt; \
     mv "/opt/cmake-${CMAKE_VERSION}-linux-${cm_arch}" /opt/cmake; \
     rm -f /tmp/cmake.tar.gz; \
     cmake --version | head -1
 
 # ---------------------------------------------------------------- 4. Flutter SDK
+# 中国大陆网络建议用官方镜像（同样路径结构）：
+#   --build-arg FLUTTER_STORAGE_BASE_URL=https://storage.flutter-io.cn
+ARG FLUTTER_STORAGE_BASE_URL="https://storage.googleapis.com"
+ENV FLUTTER_STORAGE_BASE_URL="${FLUTTER_STORAGE_BASE_URL}"
 RUN set -eux; \
-    curl -fsSL -o /tmp/flutter.tar.xz \
-      "https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_${FLUTTER_VERSION}-stable.tar.xz"; \
+    curl -fsSL --retry 5 --retry-delay 2 -o /tmp/flutter.tar.xz \
+      "${FLUTTER_STORAGE_BASE_URL}/flutter_infra_release/releases/stable/linux/flutter_linux_${FLUTTER_VERSION}-stable.tar.xz"; \
     tar -xf /tmp/flutter.tar.xz -C /opt; \
     rm -f /tmp/flutter.tar.xz; \
     git config --global --add safe.directory /opt/flutter
 
 # ---------------------------------------------------------------- 5. arm64 自举
+# arm64 需要重建 flutter_tools，会从 pub 拉依赖；大陆网络建议给 pub 镜像：
+#   --build-arg PUB_HOSTED_URL=https://pub.flutter-io.cn
+ARG PUB_HOSTED_URL="https://pub.dev"
+ENV PUB_HOSTED_URL="${PUB_HOSTED_URL}"
+# arm64 的 Dart SDK 也可单独指定下载源（默认与 FLUTTER_STORAGE_BASE_URL 一致）
+ARG DART_SDK_BASE_URL=""
+ENV DART_SDK_BASE_URL="${DART_SDK_BASE_URL}"
+
 # 官方没有 linux-arm64 的 SDK 压缩包：换掉 x64 的 dart-sdk，再让 flutter
 # 自己拉 linux-arm64 的引擎产物。
 RUN set -eux; \
@@ -94,14 +110,19 @@ RUN set -eux; \
       rm -rf /opt/flutter/bin/cache/dart-sdk /opt/flutter/bin/cache/artifacts; \
       rm -f /opt/flutter/bin/cache/flutter_tools.stamp \
             /opt/flutter/bin/cache/flutter_tools.snapshot; \
-      curl -fsSL -o /tmp/dart-sdk.zip \
-        "https://storage.googleapis.com/flutter_infra_release/flutter/${ENGINE_HASH}/dart-sdk-linux-arm64.zip"; \
+      curl -fsSL --retry 5 --retry-delay 2 -o /tmp/dart-sdk.zip \
+        "${DART_SDK_BASE_URL:-$FLUTTER_STORAGE_BASE_URL}/flutter_infra_release/flutter/${ENGINE_HASH}/dart-sdk-linux-arm64.zip"; \
       unzip -qo /tmp/dart-sdk.zip -d /opt/flutter/bin/cache; \
       echo "${ENGINE_HASH}" > /opt/flutter/bin/cache/dart-sdk.stamp; \
       rm -f /tmp/dart-sdk.zip; \
     fi; \
     flutter --version; \
-    flutter precache --linux; \
+    for i in 1 2 3 4 5; do \
+      flutter precache --linux && break; \
+      echo "precache 失败，第 $i 次重试"; \
+      [ "$i" = "5" ] && exit 1; \
+      sleep 3; \
+    done; \
     flutter config --no-analytics >/dev/null 2>&1 || true
 
 WORKDIR /src

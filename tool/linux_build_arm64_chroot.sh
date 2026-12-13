@@ -59,7 +59,7 @@ done
 # Flutter SDK 与 cmake 从宿主机借（同架构，直接用）
 mkdir -p "${CHROOT}/opt/flutter" "${CHROOT}/opt/cmake" "${CHROOT}/src"
 for d in /opt/flutter /opt/cmake; do
-  [[ -d "$d" ]] || die "宿主机缺少 $d（Flutter SDK / CMake>=3.18）"
+  [[ -d "$d" ]] || die "宿主机缺少 ${d}（Flutter SDK / CMake>=3.18）"
   mountpoint -q "${CHROOT}${d}" || mount --bind "$d" "${CHROOT}${d}"
 done
 mountpoint -q "${CHROOT}/src" || mount --bind "$ROOT" "${CHROOT}/src"

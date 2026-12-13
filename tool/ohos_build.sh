@@ -34,9 +34,9 @@ die() { printf '\033[1;31m[ohos] %s\033[0m\n' "$*" >&2; exit 1; }
 
 setup_env() {
   [[ -x "$FLUTTER_OHOS/bin/flutter" ]] || \
-    die "找不到鸿蒙 Flutter SDK：$FLUTTER_OHOS（可用 FLUTTER_OHOS 指定）"
+    die "找不到鸿蒙 Flutter SDK：${FLUTTER_OHOS}（可用 FLUTTER_OHOS 指定）"
   [[ -d "$DEVECO_SDK_HOME" ]] || \
-    die "找不到 HarmonyOS SDK：$DEVECO_SDK_HOME（可用 DEVECO_SDK_HOME 指定）"
+    die "找不到 HarmonyOS SDK：${DEVECO_SDK_HOME}（可用 DEVECO_SDK_HOME 指定）"
 
   export PATH="$FLUTTER_OHOS/bin:$NODE_HOME/bin:$DEVECO_TOOLS/tools/ohpm/bin:$DEVECO_TOOLS/tools/hvigor/bin:$PATH"
   # hvigor 在 HarmonyOS 产品下会忽略 ohos/local.properties，只认环境变量

@@ -40,7 +40,7 @@ die()  { printf '\033[1;31m[remote]\033[0m %s\n' "$*" >&2; exit 1; }
 
 SSH_OPTS=(-o BatchMode=yes -o ConnectTimeout=15)
 ssh "${SSH_OPTS[@]}" "$HOST" true 2>/dev/null || \
-  die "无法连接 $HOST（先在终端确认 ssh $HOST 能通）"
+  die "无法连接 ${HOST}（先在终端确认 ssh $HOST 能通）"
 
 log "远端信息"
 ssh "${SSH_OPTS[@]}" "$HOST" 'printf "  host=%s arch=%s os=%s\n" "$(hostname)" "$(uname -m)" "$(. /etc/os-release; echo "$PRETTY_NAME")"'

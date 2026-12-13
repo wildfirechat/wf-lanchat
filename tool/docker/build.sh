@@ -27,7 +27,16 @@ cd "$ROOT"
 
 TARGETS=()
 ARCH="$(dpkg --print-architecture 2>/dev/null || true)"
-[[ -z "$ARCH" ]] && ARCH="$(uname -m | sed 's/x86_64/amd64/; s/aarch64/arm64/')"
+case "${ARCH:-}" in
+  amd64|arm64) ;;
+  *)
+    case "$(uname -m)" in
+      x86_64|amd64)  ARCH=amd64 ;;
+      aarch64|arm64) ARCH=arm64 ;;
+      *) ARCH="" ;;
+    esac
+    ;;
+esac
 PROXY="${PROXY:-${HTTPS_PROXY:-}}"
 REBUILD=0
 SHELL_ONLY=0
@@ -73,12 +82,12 @@ command -v docker >/dev/null 2>&1 || die "找不到 docker（本机未安装或�
 
 case "$ARCH" in
   amd64|arm64) ;;
-  *) die "未知 --arch：$ARCH（可选 amd64 / arm64）" ;;
+  *) die "未知 --arch：${ARCH}（可选 amd64 / arm64）" ;;
 esac
 for t in "${TARGETS[@]}"; do
   case "$t" in
     uos|kylin) ;;
-    *) die "未知 --target：$t（可选 uos / kylin）" ;;
+    *) die "未知 --target：${t}（可选 uos / kylin）" ;;
   esac
 done
 
