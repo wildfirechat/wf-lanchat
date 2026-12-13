@@ -67,3 +67,7 @@ native_tools/linux/
 native_tools/windows/
 native_tools/macos/
 store/
+
+# 发布产物目录：二进制（apk/deb/AppImage/tar.gz/校验和）不入库，只保留 README 与打包说明
+/release/**
+!/release/README.md
