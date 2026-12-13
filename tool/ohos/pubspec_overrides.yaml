@@ -1,0 +1,69 @@
+# HarmonyOS NEXT 构建专用依赖覆盖（模板，提交到仓库）。
+# 用 tool/ohos_build.sh enable 复制到项目根目录 pubspec_overrides.yaml，
+# 用 tool/ohos_build.sh disable 移除；不要手工长期保留根目录那份，
+# 否则 url_launcher / path_provider / sqlite3 等会被替换成鸿蒙 fork，
+# 影响 Android / iOS / 桌面端构建。说明见 OHOS_BUILD.md。
+dependency_overrides:
+  uuid: ^4.4.2
+  flutter_lints: ^5.0.0
+
+  path_provider:
+    git:
+      url: "https://gitcode.com/openharmony-sig/flutter_packages.git"
+      path: packages/path_provider/path_provider
+
+  shared_preferences:
+    git:
+      url: "https://gitcode.com/openharmony-tpc/flutter_packages.git"
+      path: packages/shared_preferences/shared_preferences
+
+  image_picker:
+    git:
+      url: "https://gitcode.com/openharmony-tpc/flutter_packages.git"
+      path: packages/image_picker/image_picker
+      ref: br_image_picker-v1.1.2_ohos
+
+  url_launcher:
+    git:
+      url: "https://gitcode.com/openharmony-tpc/flutter_packages.git"
+      path: packages/url_launcher/url_launcher
+      ref: br_url_launcher-v6.3.0_ohos
+
+  flutter_sound:
+    git:
+      url: https://gitcode.com/openharmony-sig/flutter_sound.git
+      ref: br_v9.28.0_ohos
+
+  flutter_webrtc:
+    git:
+      url: "https://gitcode.com/openharmony-sig/fluttertpc_flutter_webrtc.git"
+      ref: br_3.41_dev
+
+  permission_handler:
+    git:
+      url: "https://gitcode.com/openharmony-sig/flutter_permission_handler.git"
+      path: permission_handler
+
+  flutter_local_notifications:
+    git:
+      url: "https://gitcode.com/openharmony-sig/fluttertpc_flutter_local_notifications.git"
+      path: flutter_local_notifications
+      ref: 22.0.1-ohos-1.0.0-beta.1
+
+  open_filex:
+    git:
+      url: "https://gitcode.com/openharmony-sig/fluttertpc_open_filex.git"
+
+  # drift 的 sqlite3 原生库：CPF-Flutter 的鸿蒙适配分支。ohos 插件通过
+  # ohpm 依赖 sqlite3-native-library，把 libsqlite3.so 打进 HAP。
+  sqlite3_flutter_libs:
+    git:
+      url: "https://gitcode.com/CPF-Flutter/fluttertpc_sqlite3_flutter_libs.git"
+      ref: 0.5.41-ohos-1.0.0
+      path: legacy/sqlite3_flutter_libs
+
+  # sqlite3 Dart 包：pub.dev 版不认识 ohos，这里内置一份 2.9.4 补丁版
+  # （load_library.dart 增加 ohos 分支，从 libsqlite3.so 加载）。
+  # 2.9.4 满足 drift 2.31 的 sqlite3 ^2.6.0 约束，且带 drift 需要的 jsonb API。
+  sqlite3:
+    path: tool/ohos/sqlite3

@@ -1,0 +1,75 @@
+Política de Privacidad
+
+Fecha de actualización: 15 de octubre de 2026
+Fecha de entrada en vigor: 15 de octubre de 2026
+
+«Wildfire LAN» («野火邻信», en adelante, el «Software») es desarrollado por Beijing Yehuo Wuxian Wangluo Keji Youxian Gongsi (Beijing Wildfire Infinite Network Technology Co., Ltd., en adelante, «nosotros»). Somos plenamente conscientes de la importancia de la información personal y de la privacidad de las comunicaciones. El Software se rige por el principio de diseño «sin servidor central, los datos no salen de la LAN y sin necesidad de registro», protegiendo su privacidad desde la propia arquitectura. La presente Declaración explica de forma completa la recopilación, el uso, el almacenamiento y la protección de la información implicadas en el Software; le rogamos que la lea detenidamente antes de utilizar el Software.
+
+1. Principio fundamental: no recopilamos ni almacenamos sus datos en ningún servidor
+
+1.1 El Software no tiene servidor central ni sistema de registro de cuentas. No recopilamos, almacenamos ni tratamos sus datos personales en ningún servidor; el Software no integra ningún SDK de terceros con fines estadísticos, de análisis, publicitarios o de seguimiento, y jamás vendemos ni compartimos sus datos con ningún tercero.
+1.2 Para que otros usuarios de la misma LAN puedan descubrirle y establecer una conexión con usted, el Software genera y conserva de forma persistente en su dispositivo un identificador de dispositivo (deviceId), y difunde dentro de la LAN su apodo, el nombre de su dispositivo, su avatar y la dirección y el puerto de red necesarios para establecer la conexión, a fin de que los demás dispositivos de la misma red puedan identificarle y conectarse. Fuera de lo anterior, sus datos —como el historial de conversaciones y los archivos— solo se guardan en su propio dispositivo.
+
+2. Cómo recopila y utiliza la información el Software
+
+El Software no recopila información personal; únicamente trata, de forma local y dentro de la LAN, la siguiente información necesaria para la realización de sus funciones esenciales:
+
+2.1 Apodo y avatar: el apodo y el avatar que usted configure solo se utilizan para mostrarse a otros usuarios dentro de la LAN; se difunden a los dispositivos de la misma red y jamás se envían a Internet.
+2.2 Información de descubrimiento de dispositivos: el Software descubre otros dispositivos mediante difusión UDP en la LAN. El contenido difundido solo incluye el nombre del dispositivo, el apodo, el avatar y la información técnica necesaria para establecer la conexión, como la dirección y el puerto de red, y su alcance se limita estrictamente a la LAN en la que se encuentra.
+2.3 Mensajes y archivos: todos los mensajes de texto, imágenes, notas de voz y archivos se transfieren directamente de punto a punto entre los dispositivos de las partes comunicantes, sin pasar por ningún servidor de terceros ni cargarse en ninguno.
+2.4 Almacenamiento local: todos sus datos —el historial de conversaciones, la información de contactos, los archivos recibidos y los ajustes— solo se almacenan en su propio dispositivo; no los poseemos ni nos es posible acceder a ellos.
+2.5 Información de denuncias: cuando usted utilice activamente la función de denuncia de la aplicación, el correo de denuncia (que incluye el contenido del mensaje denunciado, el identificador del dispositivo del remitente y la hora del mensaje) se enviará a nuestra dirección de correo electrónico; para más detalles, consulte la octava sección de la presente Declaración.
+
+3. Permisos del sistema
+
+Para la realización de las funciones correspondientes, el Software puede solicitar los siguientes permisos del sistema, cuya concesión depende exclusivamente de su decisión; la denegación de un permiso no afecta al uso de las demás funciones ajenas a dicho permiso:
+
+3.1 Permiso de red local: se utiliza para descubrir otros dispositivos y comunicarse dentro de la LAN; es el permiso esencial y fundamental del Software.
+3.2 Permiso de almacenamiento/acceso a archivos: se utiliza para enviar y guardar las imágenes y los archivos que usted seleccione activamente, así como para guardar los archivos recibidos.
+3.3 Permisos de cámara y de fototeca: se utilizan para tomar o seleccionar imágenes y vídeos y enviarlos a los usuarios que usted designe.
+3.4 Permiso de micrófono: se utiliza para enviar mensajes de voz y realizar llamadas de audio y vídeo.
+3.5 Permiso de notificaciones: se utiliza para avisarle cuando reciba nuevos mensajes.
+
+Los permisos anteriores solo surten efecto cuando usted utiliza la función correspondiente, y la información tratada se emplea únicamente para dicha función, no para ningún otro fin.
+
+4. Requisitos del entorno de red y responsabilidad en materia de seguridad
+
+4.1 El Software solo es apto para entornos de LAN de confianza (como la red doméstica gestionada por usted mismo o la red de oficina gestionada por su entidad). La seguridad de la LAN en la que se encuentra es responsabilidad de su administrador de red (usted mismo, su entidad o el proveedor de servicios de red), quien, conforme a la ley, tiene derecho a supervisar y gestionar las comunicaciones dentro de la red.
+4.2 No utilice el Software para transmitir información sensible en entornos de red pública no confiables (como Wi-Fi público de acceso abierto). El uso del Software en tales entornos de red conlleva riesgos —como la filtración de información— que usted asumirá por su cuenta.
+
+5. Protección de la seguridad de la información
+
+5.1 Dado que los datos solo se almacenan en su dispositivo, le rogamos que lo custodie adecuadamente, que configure un código de desbloqueo en el dispositivo y que evite su pérdida o el uso no autorizado por parte de terceros.
+5.2 Le recomendamos que, cuando se comunique con contactos importantes, utilice la función de confianza de dispositivos que ofrece el Software para verificar la identidad de la otra parte y prevenir la suplantación por parte de dispositivos maliciosos dentro de la LAN.
+5.3 Si detecta la pérdida del dispositivo o conexiones anómalas, elimine a tiempo los datos del Software o utilice la función de bloqueo, y póngase en contacto con el administrador de su red para que investigue los dispositivos anómalos de la red.
+
+6. Sus derechos y la eliminación de datos
+
+6.1 Puede eliminar en cualquier momento las conversaciones, los historiales de mensajes y los archivos recibidos dentro del Software.
+6.2 La desinstalación del Software eliminará por completo todos los datos que este haya almacenado en su dispositivo. Dado que no poseemos ninguno de sus datos, no necesita —ni le es posible— solicitarnos la consulta, la copia, la rectificación o la eliminación de datos.
+
+7. Protección de menores
+
+El Software no presta servicios dirigidos activamente a menores de edad ni recopila activamente información personal de ningún usuario. Si usted es menor de edad, utilice el Software bajo la orientación y el consentimiento de su tutor legal.
+
+8. Excepciones: denuncias y uso compartido de la información
+
+8.1 Cuando denuncie activamente un mensaje mediante la función de denuncia del Software, el correo de denuncia —que contiene el contenido del mensaje denunciado, el identificador del dispositivo del remitente y la hora del mensaje— se enviará a support@wildfirechat.cn. Dicha información es el único contenido de usuario que recibimos de forma activa por su parte; se utiliza únicamente para tramitar su denuncia y para mejorar las capacidades de filtrado y bloqueo del Software, no la utilizaremos para ningún otro fin ni la divulgaremos a terceros (salvo que las leyes y los reglamentos impongan obligaciones en sentido contrario).
+8.2 Dado que el Software carece de servidor central, no tenemos derecho a acceder ni a eliminar ningún contenido de las comunicaciones dentro de su LAN. Si considera que existen contenidos ilegales o infractores en la LAN, dirija su reclamación al administrador de su red o a su proveedor de servicios de red, a fin de que los gestione a nivel de red; si se trata de conductas que pudieran constituir delitos o infracciones penales, denúncielas ante los órganos competentes.
+
+9. Función opcional: transcripción de voz (servicio de despliegue independiente)
+
+9.1 La transcripción de voz es una función opcional completamente independiente del Software. De forma predeterminada, esta función no está habilitada y no se produce carga alguna de audio ni de mensajes de voz. Solo cuando usted configure manualmente en los ajustes la dirección de un servidor de reconocimiento de voz, los archivos de audio de los mensajes de voz se enviarán a dicho servidor para su reconocimiento; en ese caso, el audio sale de su dispositivo y de su LAN.
+9.2 Ese servidor de reconocimiento es desplegado y gestionado por su entidad, su administrador de red o usted mismo; no es operado ni controlado por nosotros, y no asumimos responsabilidad alguna por su seguridad, su disponibilidad ni sus prácticas de tratamiento de la información.
+9.3 Si su entidad ha desplegado este servicio, utilícelo estrictamente conforme a las normas y los requisitos de dicha entidad y conéctese únicamente al servidor designado por ella; no utilice servicios de terceros o de origen no confiable, a fin de evitar la filtración de la información de voz. Las consecuencias —como la filtración de información— derivadas de una configuración o un uso inadecuados correrán a cargo de quien despliegue el servicio y de quien lo utilice. Le recomendamos habilitar para este servicio una transmisión cifrada (como HTTPS).
+
+10. Actualizaciones de la presente Declaración
+
+Podremos revisar la presente Declaración cuando resulte oportuno atendiendo a los cambios en las funciones del producto o en las leyes y los reglamentos; la Declaración actualizada se publicará dentro del Software o en el sitio web oficial, con indicación de su fecha de actualización. Le rogamos que la consulte periódicamente para conocer la versión más reciente. Si continúa utilizando el Software tras la actualización de la presente Declaración, se considerará que acepta la Declaración actualizada.
+
+11. Contacto
+
+Si tiene cualquier duda, comentario o sugerencia sobre la presente Declaración o sobre la protección de la privacidad, puede ponerse en contacto con nosotros a través de:
+Correo electrónico: support@wildfirechat.cn
+
+Beijing Wildfire Infinite Network Technology Co., Ltd.

@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "WFLanChat"
+    },
+    { "name": "reason_microphone", "value": "Used for voice calls" },
+    { "name": "camera_auth_reason", "value": "Used for scanning codes and taking photos" },
+    { "name": "reason_read_media", "value": "Used to select images to send" },
+    { "name": "reason_write_media", "value": "Used to save received files" }
+  ]
+}

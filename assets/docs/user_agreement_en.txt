@@ -1,0 +1,75 @@
+User Agreement
+
+Last updated: October 15, 2026
+Effective date: October 15, 2026
+
+Welcome to "Wildfire LAN" (the "Software"). The Software is developed and provided by Beijing Wildfire Infinite Network Technology Co., Ltd. ("we" or the "Company"). Please read this Agreement carefully and fully understand all of its contents before using the Software, in particular the provisions regarding network environment requirements, user responsibilities and limitation of liability. By downloading, installing or using the Software, you acknowledge that you have read and agree to be bound by all terms of this Agreement; if you do not agree to any part of this Agreement, please stop installing and using the Software and uninstall it immediately.
+
+1. Software Features and Architecture
+
+1.1 The Software is an instant messaging tool for use within a local area network (the same local network environment). It has no central server and no account registration system; the communicating parties establish a direct connection with each other within the LAN to communicate.
+1.2 Key features include: automatic device discovery within the LAN, one-to-one text/image/voice/file messages, group chat, voice/video calls, file transfer, and more.
+1.3 The Software does not rely on any Internet server; your communication content does not leave the LAN you are on, nor is it uploaded to our servers or any third party's servers, except for optional services configured by you or your organization in accordance with your own policies (such as a voice transcription server); see the Privacy Policy for details.
+
+2. License
+
+2.1 We grant you a personal, non-exclusive, non-transferable, revocable license that may not be sublicensed, permitting you to install and use the Software only on devices you legally own and only for the purposes contemplated by this Agreement.
+2.2 Without our written permission, you may not reverse engineer, decompile or disassemble the Software (except as expressly permitted by applicable law), nor modify, translate, rent, sell, distribute or sublicense the Software or any part of it, nor use the Software to provide any commercial communication services.
+
+3. Network Environment Requirements and Conditions of Use (Important)
+
+3.1 The Software is intended solely for trusted LAN environments, such as a home network managed by you personally or an office network managed by your organization. You acknowledge that the administrator of the LAN you are on (you yourself, your organization's IT/network management department, or the network service provider) has the right under applicable law to conduct necessary monitoring and management of communications within that network.
+3.2 Do not use the Software to transmit any sensitive information over untrusted public network environments (such as open public Wi-Fi or unfamiliar networks of unknown origin). If you insist on using the Software in such network environments, all risks and losses arising therefrom shall be borne by you alone.
+3.3 Please properly configure and apply the security policies of your network (such as network access control and access management). Any consequences arising from security issues inherent in the LAN environment itself (including but not limited to network eavesdropping, malicious device access, or lawful management actions taken by the network administrator) are not defects of the Software itself, and we assume no liability for them.
+
+4. User Conduct and User-Generated Content
+
+4.1 You undertake to comply with the laws and regulations of your country or region and to respect public order and morals, and you shall not use the Software to send or disseminate the following content or engage in the following acts:
+(1) content that is illegal or criminal, endangers national security, or infringes upon others' legitimate rights and interests such as intellectual property rights, privacy rights and rights of reputation;
+(2) obscene, pornographic, violent, terrorist, gambling, fraudulent, insulting, defamatory, harassing or spam content;
+(3) acts that interfere with or disrupt the normal operation of other devices or the network within the LAN;
+(4) any other activity prohibited by laws or regulations.
+4.2 The Software is a direct communication tool between users. As there is no central server, we are technically unable to — and have no legal right to — review, filter, intercept or delete any content you send through the Software. All content you send or disseminate, and all legal liability arising therefrom, shall be borne by you alone.
+4.3 We oppose any form of abuse. The Software includes features such as objectionable-content filtering and user blocking; you should make good use of such features to protect your own rights and interests.
+
+5. Reporting, Blocking and Complaint Channels
+
+5.1 In-app reporting: you may long-press any message to report it. A report email (containing the reported message content, the sender's device identifier and the message time) will be sent to support@wildfirechat.cn, and is used solely to process your report and to improve the Software's filtering and blocking capabilities. We will respond within a reasonable period (usually within 24 hours).
+5.2 Important notice regarding content removal and complaints: as the Software has no central server, all of your communication data is stored only on your own device and on the devices of the parties you communicate with; we have no right to access, review or delete any content within your LAN, nor can we block or ban any user within the LAN. If you discover illegal or unlawful content on the network, please report it to or complain with the administrator of your network or the network service provider, who will manage such content at the network level; if a crime is suspected, you have the right to report it to the competent authorities. We will provide assistance to the best of our ability (such as guiding you in using the blocking feature).
+5.3 Blocking abusive users: you may block any user at any time. After blocking, you will no longer receive any messages from that user, and you may unblock the user at any time. Blocking takes effect only on your own device; you may export relevant evidence and complain to your network administrator, requesting that network-level measures be taken against the corresponding device.
+
+6. Data and Content
+
+6.1 Your chat history, contact information, received files and other data are stored only on your own device. We do not store, and have no access to, any of your communication data.
+6.2 Please back up your data yourself. We cannot recover, and assume no liability for, data loss caused by device loss, damage, replacement, software uninstallation or similar reasons.
+6.3 The communication security of the Software depends on the security of your LAN environment. Please use the Software in a trusted network environment and, when communicating with important contacts, use the security features provided by the Software (such as device trust) to verify the other party's identity.
+
+7. Intellectual Property
+
+7.1 All intellectual property rights in and to the Software, including its interfaces, icons, code, documentation and related materials (including but not limited to copyrights, trademark rights and patent rights), are owned by Beijing Wildfire Infinite Network Technology Co., Ltd. and are protected by law.
+7.2 Without our written permission, no person may use, copy, modify or disseminate the above intellectual property content for any purpose.
+
+8. Disclaimer
+
+8.1 The Software is provided on an "as is" and "as available" basis. To the maximum extent permitted by law, we make no express or implied warranties or representations regarding the merchantability, fitness for a particular purpose, accuracy, reliability, error-free operation or uninterrupted operation of the Software.
+8.2 We shall not be liable for service interruption, data loss, information leakage or other losses caused by network conditions, device compatibility, power failures, force majeure, third-party causes or your own causes.
+8.3 Communication content between you and other users, and any disputes arising therefrom, shall be resolved through negotiation between the users involved, who shall bear liability in accordance with the law; matters involving network administration shall be handled by the relevant network administrator in accordance with the law; in all cases, these are unrelated to the Company.
+8.4 Losses caused by your use of the Software in untrusted network environments, your failure to keep your device secure, or your failure to use the security features provided by the Software shall be borne by you alone.
+8.5 The Software may contain descriptions of or links to third-party resources or services, which are provided and maintained by third parties; we assume no liability for their availability, security or content.
+
+9. Changes to and Termination of This Agreement
+
+9.1 We may revise this Agreement from time to time in accordance with changes in laws, regulations, regulatory requirements or product features. The updated Agreement will be published within the Software or on the official website, with the update date indicated. Your continued use of the Software after a change is published constitutes acceptance of the revised Agreement; if you do not agree to the changes, please stop using and uninstall the Software.
+9.2 You may terminate use at any time by uninstalling the Software, whereupon this Agreement terminates from the date of uninstallation. If you breach this Agreement, we have the right to terminate your license to use the Software, without refunding any fees already paid (if any).
+
+10. Governing Law and Dispute Resolution
+
+10.1 The formation, validity, performance, interpretation and dispute resolution of this Agreement shall be governed by the laws of the People's Republic of China (for the purposes of this Agreement, excluding the laws of Hong Kong, Macao and Taiwan).
+10.2 Any dispute arising from or in connection with this Agreement shall first be resolved through friendly negotiation between the parties; failing that, either party may bring a lawsuit before the competent people's court at the Company's domicile.
+
+11. Contact Us
+
+If you have any questions, comments, complaints or suggestions regarding this Agreement or the Software, please contact us:
+Email: support@wildfirechat.cn
+
+Beijing Wildfire Infinite Network Technology Co., Ltd.

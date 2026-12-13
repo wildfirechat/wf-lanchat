@@ -1,0 +1,17 @@
+Package: @APP_ID@
+Version: @DEB_VERSION@
+Section: net
+Priority: optional
+Architecture: @ARCH@
+Maintainer: @MAINTAINER@
+Installed-Size: @INSTALLED_SIZE@
+Depends: @DEPENDS@
+Homepage: https://wildfirechat.cn
+Description: @APP_NAME_ZH@ - @APP_COMMENT@
+ 野火邻信是面向内网/局域网的即时通信工具：无需中心服务器，
+ 同一网段内自动发现、直连通信，支持文字、图片、文件、语音、
+ 音视频通话与群聊，可作为银河麒麟、统信 UOS 等国产桌面系统
+ 的内网沟通方案。
+ .
+ 全部文件安装在 /opt/apps/@APP_ID@/ 下，不修改系统配置，
+ 不使用 preinst/postinst/prerm/postrm 等维护脚本。

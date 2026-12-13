@@ -1,0 +1,75 @@
+Acuerdo de Usuario
+
+Fecha de actualización: 15 de octubre de 2026
+Fecha de entrada en vigor: 15 de octubre de 2026
+
+Bienvenido a «Wildfire LAN» («野火邻信», en adelante, el «Software»). El Software es desarrollado y proporcionado por Beijing Yehuo Wuxian Wangluo Keji Youxian Gongsi (Beijing Wildfire Infinite Network Technology Co., Ltd., en adelante, «nosotros» o la «Compañía»). Le rogamos que lea detenidamente y comprenda plenamente la totalidad del presente Acuerdo antes de utilizar el Software, en particular las cláusulas relativas a los requisitos del entorno de red, a la responsabilidad del usuario y a la limitación de responsabilidad. Al descargar, instalar o utilizar el Software, usted declara haber leído y aceptado quedar vinculado por la totalidad de los términos del presente Acuerdo. Si no está de acuerdo con alguna parte del presente Acuerdo, cese inmediatamente la instalación y el uso y desinstale el Software.
+
+1. Descripción del Software y su arquitectura
+
+1.1 El Software es una herramienta de mensajería instantánea destinada a utilizarse dentro de una red de área local (LAN, el mismo entorno de red local). El Software carece de servidor central y de sistema de registro de cuentas; las partes comunicantes establecen una conexión directa dentro de la LAN para comunicarse entre sí.
+1.2 Las funciones principales del Software incluyen: descubrimiento automático de dispositivos dentro de la LAN, mensajería individual de texto, imágenes, voz y archivos, chat de grupo, llamadas de audio y vídeo, transferencia de archivos, etc.
+1.3 El Software no depende de servidores de Internet; el contenido de las comunicaciones no sale de la LAN en la que se encuentra ni se carga en ningún servidor nuestro ni de terceros, con la única excepción de los servicios opcionales que usted o su entidad configuren conforme a sus propias normas (como un servidor de transcripción de voz), según se detalla en la Política de Privacidad.
+
+2. Licencia de uso
+
+2.1 Le concedemos una licencia personal, no exclusiva, intransferible, revocable y sin derecho de sublicencia, que solo le permite instalar y utilizar el Software en dispositivos que posea legítimamente y únicamente para los fines previstos en el presente Acuerdo.
+2.2 Sin nuestro permiso por escrito, usted no podrá realizar ingeniería inversa, descompilar ni desensamblar el Software (salvo en la medida en que la legislación aplicable lo permita expresamente), ni modificar, traducir, alquilar, vender, distribuir ni sublicenciar el Software o ninguna de sus partes, ni utilizar el Software para prestar servicios de comunicación de carácter comercial.
+
+3. Requisitos del entorno de red y condiciones de uso (cláusula importante)
+
+3.1 El Software solo es apto para entornos de LAN de confianza, como la red doméstica gestionada por usted mismo o la red de oficina gestionada por su entidad. Usted reconoce y acepta que el administrador de su LAN (usted mismo, el departamento de informatización o de redes de su entidad, o el proveedor de servicios de red) tiene, conforme a la ley, derecho a realizar la supervisión y la gestión necesarias de las comunicaciones dentro de dicha red.
+3.2 No utilice el Software para transmitir información sensible en entornos de red pública no confiables (como Wi-Fi público de acceso abierto o redes desconocidas o de origen dudoso). Si aun así utiliza el Software en tales entornos de red, todos los riesgos y pérdidas que se deriven correrán por su cuenta.
+3.3 Configure y utilice adecuadamente las políticas de seguridad de su red (como la admisión de dispositivos o el control de acceso). Cualquier consecuencia derivada de problemas de seguridad inherentes al propio entorno de la LAN (incluidos, entre otros, la escucha de la red, la conexión de dispositivos maliciosos o las actuaciones de gestión llevadas a cabo por el administrador de la red conforme a la ley) no constituye un defecto propio del Software, y no respondemos de ello.
+
+4. Normas de conducta del usuario y contenido generado por el usuario
+
+4.1 Usted se compromete a cumplir las leyes y los reglamentos de su país o región, así como el orden público y las buenas costumbres, y a no utilizar el Software para enviar ni difundir los siguientes contenidos ni realizar las siguientes conductas:
+(1) Contenidos ilegales o infractores, que pongan en peligro la seguridad nacional, o que vulneren los derechos legítimos de terceros, como los derechos de propiedad intelectual, la intimidad o el honor;
+(2) Contenidos obscenos, pornográficos, violentos, terroristas, de juego y apuestas, fraudulentos, insultantes, difamatorios, de acoso o de spam;
+(3) Conductas que interfieran o perturben el funcionamiento normal de otros dispositivos o de la red dentro de la LAN;
+(4) Cualquier otra actividad prohibida por las leyes o los reglamentos.
+4.2 El Software es una herramienta de comunicación directa entre usuarios. Al no existir servidor central, no nos es técnicamente posible ni contamos con legitimidad para examinar, filtrar, interceptar o eliminar ningún contenido que usted envíe a través del Software. Los contenidos que usted envíe o difunda y toda la responsabilidad legal que de ellos se derive correrán a cargo de usted mismo.
+4.3 Nos oponemos a cualquier forma de abuso. El Software incorpora funciones como el filtrado de contenidos inapropiados y el bloqueo de usuarios; le instamos a utilizar dichas funciones para proteger sus propios derechos e intereses.
+
+5. Denuncias, bloqueo y canales de reclamación
+
+5.1 Denuncia dentro de la aplicación: puede mantener pulsado cualquier mensaje para denunciarlo. El correo de denuncia (que incluye el contenido del mensaje denunciado, el identificador del dispositivo del remitente y la hora del mensaje) se enviará a support@wildfirechat.cn y se utilizará únicamente para tramitar su denuncia y para mejorar las capacidades de filtrado y bloqueo del Software. Responderemos en un plazo razonable (normalmente, en un máximo de 24 horas).
+5.2 Indicación importante sobre la eliminación de contenidos y las reclamaciones: dado que el Software carece de servidor central, el conjunto de sus datos de comunicación solo se guarda en su propio dispositivo y en el de sus interlocutores; no tenemos derecho a acceder, examinar ni eliminar ningún contenido de su LAN, ni podemos bloquear a ningún usuario dentro de la LAN. Si detecta contenidos ilegales o infractores en la red, diríjase al administrador de su red o a su proveedor de servicios de red para informar y reclamar, a fin de que gestione los contenidos de la red; si se trata de conductas que pudieran constituir delitos o infracciones penales, tiene derecho a denunciarlas y a presentar la correspondiente denuncia ante los órganos competentes. Prestaremos asistencia en la medida de lo posible (por ejemplo, orientándole sobre el uso de la función de bloqueo).
+5.3 Bloqueo de usuarios abusivos: puede bloquear a cualquier usuario en cualquier momento. Tras el bloqueo, dejará de recibir cualquier mensaje de dicho usuario y podrá desbloquearlo en cualquier momento. El bloqueo solo surte efecto en su propio dispositivo; puede exportar las pruebas correspondientes y presentar una reclamación ante el administrador de su red, solicitando que adopte medidas a nivel de red respecto de los dispositivos correspondientes.
+
+6. Datos y contenidos
+
+6.1 Sus datos —como el historial de conversaciones, la información de contactos y los archivos recibidos— solo se almacenan en su propio dispositivo. No almacenamos ni nos es posible acceder a ninguno de sus datos de comunicación.
+6.2 Le rogamos que realice por su cuenta sus propias copias de seguridad. Los datos perdidos por pérdida, deterioro o sustitución del dispositivo, por la desinstalación del Software o por causas análogas no podrán ser recuperados por nosotros, y no asumimos responsabilidad alguna por ello.
+6.3 La seguridad de las comunicaciones del Software depende de la seguridad del entorno de su LAN. Utilice el Software en entornos de red de confianza y, cuando se comunique con contactos importantes, sirvase de las funciones de seguridad que ofrece el Software, como la confianza de dispositivos, para verificar la identidad de la otra parte.
+
+7. Propiedad intelectual
+
+7.1 Todos los derechos de propiedad intelectual sobre el Software y sus interfaces, iconos, código, documentación y materiales relacionados (incluidos, entre otros, los derechos de autor, las marcas y las patentes) pertenecen a Beijing Wildfire Infinite Network Technology Co., Ltd. y están protegidos por las leyes y los reglamentos.
+7.2 Sin nuestro permiso por escrito, ninguna persona podrá utilizar, copiar, modificar ni difundir los contenidos de propiedad intelectual mencionados para ningún fin.
+
+8. Exención de responsabilidad
+
+8.1 El Software se proporciona «tal cual» y «según disponibilidad». En la máxima medida permitida por la ley, no otorgamos garantía ni hacemos promesa alguna, expresa o implícita, respecto de la comerciabilidad del Software, su idoneidad para un fin determinado, su exactitud, su fiabilidad, la ausencia de errores o el funcionamiento ininterrumpido.
+8.2 No asumimos responsabilidad alguna por interrupciones del servicio, pérdida de datos, filtración de información u otras pérdidas causadas por el entorno de red, la compatibilidad de los dispositivos, cortes de electricidad, fuerza mayor, causas imputables a terceros o causas imputables a usted mismo.
+8.3 Los contenidos de las comunicaciones entre usted y otros usuarios, así como cualquier controversia que de ellas se derive, serán negociados y resueltos por los usuarios implicados, quienes asumirán la responsabilidad conforme a la ley; las cuestiones relativas a la gestión de la red serán tramitadas por los administradores de las redes correspondientes conforme a la ley. Todo ello carece de relación alguna con la Compañía.
+8.4 Las pérdidas causadas por el uso del Software en entornos de red no confiables, por la custodia inadecuada del dispositivo o por no utilizar las funciones de seguridad que ofrece el Software correrán por su cuenta.
+8.5 El Software puede contener descripciones de recursos o servicios de terceros; dichos recursos o servicios son proporcionados y gestionados por terceros, y no asumimos responsabilidad alguna por su disponibilidad, su seguridad ni sus contenidos.
+
+9. Modificación y terminación del Acuerdo
+
+9.1 Podremos revisar el presente Acuerdo cuando resulte oportuno atendiendo a las leyes y los reglamentos, a los requisitos regulatorios o a los cambios en las funciones del producto; el Acuerdo actualizado se publicará dentro del Software o en el sitio web oficial, con indicación de su fecha de actualización. Si continúa utilizando el Software tras la publicación de la modificación, se considerará que acepta el Acuerdo modificado; si no está de acuerdo con el contenido modificado, cese el uso y desinstale el Software.
+9.2 Puede terminar el uso del Software en cualquier momento desinstalándolo; el presente Acuerdo quedará terminado desde la fecha de desinstalación. Si usted incumple el presente Acuerdo, tenemos derecho a terminar la licencia de uso del Software que le hayamos concedido, sin devolución de los importes ya pagados (si los hubiera).
+
+10. Legislación aplicable y resolución de controversias
+
+10.1 La celebración, la entrada en vigor, la ejecución y la interpretación del presente Acuerdo, así como la resolución de las controversias relacionadas con él, se regirán por las leyes de la República Popular China (a efectos del presente Acuerdo, sin incluir las leyes de Hong Kong, Macao y Taiwán).
+10.2 Cualquier controversia derivada del presente Acuerdo o relacionada con él deberá resolverse en primer lugar mediante negociación amistosa entre las partes; de no alcanzarse un acuerdo, cualquiera de las partes podrá interponer una demanda ante el tribunal popular con jurisdicción en el lugar donde se encuentre el domicilio de la Compañía.
+
+11. Contacto
+
+Si tiene cualquier duda, comentario, reclamación o sugerencia sobre el presente Acuerdo o sobre el Software, puede ponerse en contacto con nosotros a través de:
+Correo electrónico: support@wildfirechat.cn
+
+Beijing Wildfire Infinite Network Technology Co., Ltd.

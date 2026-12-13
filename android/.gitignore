@@ -1,0 +1,13 @@
+gradle-wrapper.jar
+/.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# 签名与凭据不入库（参考 android/key.properties.example）
+key.properties
+*.jks
+*.keystore

@@ -1,0 +1,75 @@
+Politique de confidentialité
+
+Dernière mise à jour : 15 octobre 2026
+Date d'entrée en vigueur : 15 octobre 2026
+
+« Wildfire LAN » (ci-après le « Logiciel ») est développé par Beijing Wildfire Infinite Network Technology Co., Ltd. (ci-après « nous »). Nous sommes pleinement conscients de l'importance des informations personnelles et de la confidentialité des communications. Le Logiciel repose sur une conception axée sur le principe « aucun serveur central, les données ne quittent pas le réseau local, aucune inscription requise », afin de protéger au maximum votre vie privée dès l'architecture. La présente Politique expose intégralement la collecte, l'utilisation, la conservation et la protection des informations par le Logiciel ; veuillez la lire attentivement avant d'utiliser le Logiciel.
+
+1. Principe fondamental : nous ne collectons ni ne stockons vos données sur aucun serveur
+
+1.1 Le Logiciel ne dispose d'aucun serveur central ni d'aucun système d'enregistrement de comptes. Nous ne collectons, ne stockons ni ne traitons vos données personnelles sur aucun serveur ; le Logiciel n'intègre aucun SDK tiers de statistiques, d'analyse, de publicité ou de suivi, et nous ne vendons ni ne partageons en aucun cas vos données avec un tiers.
+1.2 Afin que d'autres utilisateurs du même réseau local puissent vous découvrir et établir une connexion avec vous, le Logiciel génère et conserve localement sur votre appareil un identifiant d'appareil (deviceId), et diffuse au sein du réseau local votre pseudonyme, le nom de votre appareil, votre avatar ainsi que l'adresse réseau, le port et autres informations nécessaires à l'établissement des connexions, afin que les autres appareils du même réseau puissent vous identifier et se connecter à vous. À part cela, vos historiques de discussions, fichiers et autres données sont conservés uniquement sur votre propre appareil.
+
+2. Comment le Logiciel collecte et utilise les informations
+
+Le Logiciel ne collecte aucune information personnelle ; pour mettre en œuvre ses fonctionnalités essentielles, il traite uniquement, localement et au sein du réseau local, les informations nécessaires suivantes :
+
+2.1 Pseudonyme et avatar : le pseudonyme et l'avatar que vous définissez servent uniquement à vous présenter aux autres utilisateurs au sein du réseau local ; ils sont diffusés par broadcast aux autres appareils du même réseau et ne sont jamais envoyés sur Internet.
+2.2 Informations de découverte des appareils : le Logiciel découvre les autres appareils par broadcast UDP au sein du réseau local. Le contenu du broadcast comprend uniquement le nom de l'appareil, le pseudonyme, l'avatar ainsi que l'adresse réseau, le port et autres informations techniques nécessaires à l'établissement des connexions ; sa portée est strictement limitée à votre réseau local.
+2.3 Messages et fichiers : l'ensemble des messages texte, images, messages vocaux et fichiers est transféré directement, de pair à pair, entre les appareils des parties communicantes, sans transiter par un quelconque serveur tiers ni y être téléversé.
+2.4 Stockage local : vos historiques de discussions, informations de contacts, fichiers reçus, paramètres et l'ensemble de vos données sont conservés uniquement sur votre propre appareil ; nous ne détenons aucun de ces éléments et n'y avons aucun accès.
+2.5 Informations de signalement : lorsque vous utilisez volontairement la fonction de signalement de l'application, l'e-mail de signalement (contenant le contenu du message signalé, l'identifiant de l'appareil de l'expéditeur et l'heure du message) est envoyé à notre adresse e-mail, comme détaillé à la section 8 de la présente Politique.
+
+3. Autorisations système
+
+Pour mettre en œuvre les fonctionnalités correspondantes, le Logiciel peut demander les autorisations système suivantes ; vous décidez librement de les accorder ou non, et le refus d'accorder une autorisation n'affecte pas votre utilisation des autres fonctionnalités sans rapport avec celle-ci :
+
+3.1 Autorisation d'accès au réseau local : utilisée pour découvrir les autres appareils au sein du réseau local et communiquer avec eux ; il s'agit de l'autorisation essentielle au cœur du Logiciel.
+3.2 Autorisation d'accès au stockage / aux fichiers : utilisée pour envoyer et enregistrer les images et fichiers que vous choisissez vous-même, ainsi que pour enregistrer les fichiers reçus.
+3.3 Autorisations d'accès à l'appareil photo et à la photothèque : utilisées pour prendre ou sélectionner des images et des vidéos et les envoyer aux autres utilisateurs que vous désignez.
+3.4 Autorisation d'accès au microphone : utilisée pour envoyer des messages vocaux et passer des appels audio et vidéo.
+3.5 Autorisation de notifications : utilisée pour vous avertir de l'arrivée de nouveaux messages.
+
+Les autorisations ci-dessus ne prennent effet que lorsque vous utilisez la fonctionnalité correspondante, et les informations traitées ne servent qu'à cette fonctionnalité même, à l'exclusion de toute autre finalité.
+
+4. Exigences relatives à l'environnement réseau et responsabilité en matière de sécurité
+
+4.1 Le Logiciel est uniquement destiné à être utilisé dans des environnements de réseau local de confiance (par exemple un réseau domestique géré par vous-même ou un réseau professionnel géré par votre unité). La sécurité de votre réseau local est maintenue sous la responsabilité de son administrateur (vous-même, votre unité ou le fournisseur de services réseau) ; l'administrateur du réseau a le droit, conformément à la loi, de surveiller et de gérer les communications au sein du réseau.
+4.2 Veuillez ne pas utiliser le Logiciel pour transmettre des informations sensibles dans des environnements réseau publics non fiables (tels que les réseaux Wi-Fi publics ouverts). Si vous utilisez le Logiciel dans de tels environnements, vous assumez seul les risques en découlant, notamment le risque de fuite d'informations.
+
+5. Protection de la sécurité des informations
+
+5.1 Les données étant conservées uniquement sur votre appareil, veuillez le garder en lieu sûr, définir un code de verrouillage de l'écran et éviter sa perte ou son utilisation par des tiers non autorisés.
+5.2 Nous vous recommandons, lorsque vous communiquez avec des contacts importants, d'utiliser la fonction de confiance des appareils fournie par le Logiciel pour vérifier l'identité de votre correspondant et prévenir toute usurpation d'identité par un appareil malveillant au sein du réseau local.
+5.3 Si vous constatez la perte de votre appareil ou l'existence de connexions anormales, veuillez rapidement supprimer les données du Logiciel ou utiliser la fonction de blocage, et contacter l'administrateur de votre réseau afin de dépister les appareils anormaux au sein du réseau.
+
+6. Vos droits et suppression des données
+
+6.1 Vous pouvez à tout moment supprimer, au sein du Logiciel, les conversations, les historiques de messages et les fichiers reçus.
+6.2 La désinstallation du Logiciel supprime de manière définitive l'ensemble des données que celui-ci a stockées sur votre appareil. Nous ne détenons aucune de vos données : vous n'avez pas besoin, et n'avez pas la possibilité, de nous demander la consultation, la copie, la rectification ou la suppression de données.
+
+7. Protection des mineurs
+
+Le Logiciel ne s'adresse pas activement aux mineurs et ne collecte activement aucune information personnelle des utilisateurs. Si vous êtes mineur, veuillez utiliser le Logiciel sous la guidance et avec le consentement de votre tuteur.
+
+8. Signalement et exception au partage d'informations
+
+8.1 Lorsque vous signalez volontairement un message par le biais de la fonction de signalement du Logiciel, un e-mail contenant le contenu du message signalé, l'identifiant de l'appareil de l'expéditeur et l'heure du message est envoyé à support@wildfirechat.cn. Ces informations constituent le seul contenu utilisateur que nous recevions et que vous fournissez volontairement ; elles ne sont utilisées que pour traiter votre signalement et pour améliorer les capacités de filtrage et de blocage du Logiciel, ne font l'objet d'aucune autre finalité et ne sont divulguées à aucun tiers (sauf lorsque les lois et règlements l'exigent impérativement).
+8.2 En l'absence de serveur central, nous n'avons le droit d'accéder à ou de supprimer aucun contenu de communication au sein de votre réseau local. Si vous estimez que des contenus illégaux ou contraires aux règlements existent au sein du réseau local, veuillez en faire part à l'administrateur de votre réseau ou à votre fournisseur de services réseau, afin qu'il prenne les mesures appropriées au niveau du réseau ; si des infractions ou des crimes sont susceptibles d'être commis, veuillez les dénoncer aux autorités compétentes.
+
+9. Fonction optionnelle : transcription vocale (service déployé de manière indépendante)
+
+9.1 La transcription vocale est une fonction optionnelle totalement indépendante du Logiciel. Par défaut, cette fonction n'est pas activée et aucun téléversement d'audio ou de message vocal n'intervient. Ce n'est que lorsque vous avez configuré manuellement, dans les réglages, l'adresse d'un serveur de reconnaissance vocale que les fichiers audio de vos messages vocaux sont envoyés à ce serveur aux fins de reconnaissance ; dans ce cas, l'audio quitte votre appareil et votre réseau local.
+9.2 Ce serveur de reconnaissance est déployé, installé et géré par votre unité, par l'administrateur de votre réseau ou par vous-même ; il n'est ni exploité ni contrôlé par nous, et nous déclinons toute responsabilité quant à sa sécurité, sa disponibilité et ses pratiques de traitement des informations.
+9.3 Si votre unité a déployé ce service, veuillez l'utiliser strictement conformément aux règles et exigences de votre unité et ne vous connecter qu'au serveur désigné par celle-ci ; veuillez ne pas utiliser de service de tiers ou de source non fiable, afin d'éviter toute fuite d'informations vocales. Les conséquences, telles que des fuites d'informations, résultant d'une configuration ou d'une utilisation inappropriées incombent à la personne ayant configuré le service et à l'utilisateur. Nous vous recommandons d'activer pour ce service un protocole de transmission chiffré (par exemple HTTPS).
+
+10. Mise à jour de la présente Politique
+
+Nous pouvons réviser la présente Politique en temps opportun en fonction de l'évolution des fonctionnalités du produit ou des lois et règlements ; la version mise à jour sera publiée au sein du Logiciel ou sur le site officiel, avec sa date de mise à jour. Veuillez la consulter régulièrement afin de prendre connaissance de la dernière version. Le fait de continuer à utiliser le Logiciel après la mise à jour de la présente Politique vaut acceptation de la Politique mise à jour.
+
+11. Nous contacter
+
+Pour toute question, remarque ou suggestion concernant la présente Politique ou la protection de la vie privée, vous pouvez nous contacter par les moyens suivants :
+E-mail : support@wildfirechat.cn
+
+Beijing Wildfire Infinite Network Technology Co., Ltd.

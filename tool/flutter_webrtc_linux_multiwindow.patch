@@ -1,0 +1,14 @@
+diff --git a/linux/flutter_webrtc_plugin.cc b/linux/flutter_webrtc_plugin.cc
+index 1234567..abcdefg 100644
+--- a/linux/flutter_webrtc_plugin.cc
++++ b/linux/flutter_webrtc_plugin.cc
+@@ -73,7 +73,7 @@ class FlutterWebRTCPluginImpl : public FlutterWebRTCPlugin {
+ }  // namespace flutter_webrtc_plugin
+ 
+ void flutter_web_r_t_c_plugin_register_with_registrar(
+     FlPluginRegistrar* registrar) {
+-  static auto* plugin_registrar = new flutter::PluginRegistrar(registrar);
++  auto* plugin_registrar = new flutter::PluginRegistrar(registrar);
+   flutter_webrtc_plugin::FlutterWebRTCPluginImpl::RegisterWithRegistrar(
+       plugin_registrar);
+ }

@@ -1,0 +1,18 @@
+diff --git a/linux/window_manager_plugin.cc b/linux/window_manager_plugin.cc
+index 1234567..abcdefg 100644
+--- a/linux/window_manager_plugin.cc
++++ b/linux/window_manager_plugin.cc
+@@ -967,8 +967,14 @@ void _emit_event(WindowManagerPlugin* plugin, const char* event_name) {
+ }
+ 
+ gboolean on_window_close(GtkWidget* widget, GdkEvent* event, gpointer data) {
+   WindowManagerPlugin* plugin = WINDOW_MANAGER_PLUGIN(data);
++  g_warning("window_manager: delete-event, _is_prevent_close=%d",
++            plugin->_is_prevent_close);
+   _emit_event(plugin, "close");
++  if (plugin->_is_prevent_close) {
++    g_signal_stop_emission_by_name(widget, "delete-event");
++  }
+   return plugin->_is_prevent_close;
+ }
+ 

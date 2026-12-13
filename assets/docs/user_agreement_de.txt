@@ -1,0 +1,75 @@
+Nutzungsvereinbarung
+
+Zuletzt aktualisiert: 15. Oktober 2026
+Datum des Inkrafttretens: 15. Oktober 2026
+
+Willkommen bei „Wildfire LAN“ (野火邻信, nachfolgend die „Software“). Die Software wird von Beijing Wildfire Infinite Network Technology Co., Ltd. (nachfolgend „wir“ oder das „Unternehmen“) entwickelt und bereitgestellt. Bitte lesen Sie vor der Nutzung der Software diese Vereinbarung sorgfältig und vollständig durch, insbesondere die Bestimmungen zu den Anforderungen an die Netzwerkumgebung, zur Verantwortung der Nutzer und zur Haftungsbeschränkung. Mit dem Herunterladen, Installieren oder Nutzen der Software erklären Sie, dass Sie diese Vereinbarung gelesen haben und alle ihre Bestimmungen akzeptieren. Wenn Sie mit einem Teil dieser Vereinbarung nicht einverstanden sind, installieren und nutzen Sie die Software bitte nicht weiter und deinstallieren Sie sie unverzüglich.
+
+1. Funktionen und Architektur der Software
+
+1.1 Die Software ist ein Instant-Messaging-Werkzeug zur Nutzung innerhalb eines lokalen Netzwerks (LAN, dieselbe lokale Netzwerkumgebung). Die Software kommt ohne zentralen Server und ohne Kontenregistrierungssystem aus; die kommunizierenden Parteien bauen innerhalb des LAN eine direkte Verbindung zueinander auf.
+1.2 Zu den wichtigsten Funktionen gehören: automatische Geräteerkennung innerhalb des LAN, Text-/Bild-/Sprach-/Dateinachrichten zwischen zwei Nutzern, Gruppenchats, Sprach-/Videoanrufe sowie Dateiübertragung.
+1.3 Die Software ist von keinem Internetserver abhängig; die Kommunikationsinhalte verlassen Ihr LAN nicht und werden nicht auf Server von uns oder Dritten hochgeladen. Ausgenommen hiervon sind optionale Dienste, die Sie oder Ihre Einrichtung nach eigenen Vorgaben selbst konfigurieren (etwa ein Server zur Transkription von Sprachnachrichten), siehe die Datenschutzerklärung.
+
+2. Nutzungslizenz
+
+2.1 Wir gewähren Ihnen eine persönliche, nicht ausschließliche, nicht übertragbare, widerrufliche und nicht unterlizenzierbare Nutzungslizenz, die lediglich die Installation und Nutzung der Software auf rechtmäßig erworbenen Geräten und ausschließlich für die in dieser Vereinbarung vorgesehenen Zwecke erlaubt.
+2.2 Ohne unsere schriftliche Genehmigung dürfen Sie die Software nicht zurückentwickeln (Reverse Engineering), dekompilieren oder disassemblieren (soweit dies nicht ausdrücklich durch anwendbares Recht gestattet ist), die Software oder Teile davon weder verändern, übersetzen, vermieten, verkaufen, verbreiten noch unterlizenzieren und über die Software keine kommerziellen Kommunikationsdienste anbieten.
+
+3. Anforderungen an die Netzwerkumgebung und Nutzungsbedingungen (wichtige Bestimmungen)
+
+3.1 Die Software ist ausschließlich für vertrauenswürdige LAN-Umgebungen bestimmt, etwa ein von Ihnen selbst verwaltetes Heimnetzwerk oder ein von Ihrer Einrichtung verwaltetes Büronetzwerk. Sie bestätigen, dass Ihnen bekannt ist: Der Administrator Ihres LAN (Sie selbst, die IT-/Netzwerkverwaltung Ihrer Einrichtung oder der Netzwerkdienstleister) ist gesetzlich berechtigt, die Kommunikation innerhalb dieses Netzwerks im notwendigen Umfang zu überwachen und zu verwalten.
+3.2 Übertragen Sie in nicht vertrauenswürdigen öffentlichen Netzwerkumgebungen (etwa offene öffentliche WLANs oder fremde bzw. unbekannte Netzwerke) mit der Software keine sensiblen Informationen. Wenn Sie die Software dennoch in einer solchen Umgebung nutzen, tragen Sie alle daraus entstehenden Risiken und Verluste selbst.
+3.3 Konfigurieren und nutzen Sie die Sicherheitsrichtlinien Ihres Netzwerks (etwa Netzzugangskontrolle, Zugriffssteuerung) sorgfältig. Für Folgen, die aus Sicherheitsproblemen der LAN-Umgebung selbst entstehen (einschließlich, aber nicht beschränkt auf Abhören im Netz, den Anschluss bösartiger Geräte und gesetzlich vorgenommene Verwaltungshandlungen des Netzwerkadministrators), übernehmen wir keine Verantwortung, da dies kein Fehler der Software selbst ist.
+
+4. Verhaltensregeln für Nutzer und nutzergenerierte Inhalte
+
+4.1 Sie verpflichten sich, die Gesetze und Vorschriften Ihres Landes oder Ihrer Region sowie die öffentliche Ordnung und die guten Sitten zu beachten, und die Software nicht zu Folgendem zu verwenden:
+(1) das Versenden oder Verbreiten rechtswidriger Inhalte, die die nationale Sicherheit gefährden oder die geistigen Eigentumsrechte, die Privatsphäre, das Persönlichkeitsrecht oder sonstige rechtmäßige Rechte anderer verletzen;
+(2) das Versenden oder Verbreiten anstößiger Inhalte, etwa obszöne, pornografische, gewalttätige, terroristische, glücksspiel- oder betrugsbezogene, beleidigende, verleumderische oder belästigende Inhalte sowie unerwünschte Massennachrichten (Spam);
+(3) das Stören oder Beeinträchtigen anderer Geräte im LAN oder des ordnungsgemäßen Betriebs des Netzwerks;
+(4) sonstige gesetzlich verbotene Tätigkeiten.
+4.2 Die Software ist ein Werkzeug zur direkten Kommunikation zwischen Nutzern. Da sie ohne zentralen Server arbeitet, können wir die von Ihnen versendeten Inhalte technisch nicht prüfen, filtern, blockieren oder löschen und sind hierzu rechtlich auch nicht berechtigt. Für die von Ihnen gesendeten und verbreiteten Inhalte sowie alle daraus entstehenden rechtlichen Konsequenzen tragen Sie allein die Verantwortung.
+4.3 Wir lehnen jede Form von Missbrauch ab. Die Software verfügt über Funktionen wie die Filterung anstößiger Inhalte und die Blockierung von Nutzern; nutzen Sie diese Funktionen, um Ihre eigenen Rechte zu schützen.
+
+5. Meldung, Blockierung und Beschwerdewege
+
+5.1 Meldung in der App: Sie können jede Nachricht durch langes Drücken melden. Eine Melde-E-Mail (mit dem Inhalt der gemeldeten Nachricht, der Gerätekennung des Absenders und dem Zeitpunkt der Nachricht) wird an support@wildfirechat.cn gesendet und ausschließlich zur Bearbeitung Ihrer Meldung sowie zur Verbesserung der Filter- und Blockierfunktionen der Software verwendet. Wir antworten in der Regel innerhalb von 24 Stunden.
+5.2 Wichtiger Hinweis zur Löschung von Inhalten und zu Beschwerden: Da die Software ohne zentralen Server arbeitet, werden Ihre gesamten Kommunikationsdaten ausschließlich auf Ihrem eigenen Gerät und dem Gerät Ihres Gegenübers gespeichert. Wir sind nicht berechtigt, auf Inhalte in Ihrem LAN zuzugreifen, sie zu prüfen oder zu löschen, und können keine Nutzer im LAN sperren. Wenn Sie rechtswidrige Inhalte im Netzwerk feststellen, richten Sie Ihre Beschwerde bitte an den Administrator Ihres Netzwerks oder an den Netzwerkdienstleister, damit dieser die Netzwerkinhalte verwaltet; bei Verdacht auf Straftaten oder Rechtsverstöße können Sie dies bei den zuständigen Behörden melden oder Anzeige erstatten. Wir leisten im Rahmen unserer Möglichkeiten Unterstützung (etwa durch Hinweise zur Nutzung der Blockierfunktion).
+5.3 Blockierung missbräuchlicher Nutzer: Sie können jederzeit jeden Nutzer blockieren. Nach der Blockierung empfangen Sie keine Nachrichten mehr von diesem Nutzer und können die Blockierung jederzeit aufheben. Die Blockierung gilt nur auf dem eigenen Gerät; Sie können relevante Beweise exportieren und bei Ihrem Netzwerkadministrator Beschwerde einlegen, damit dieser die betreffenden Geräte auf Netzwerkebene behandelt.
+
+6. Daten und Inhalte
+
+6.1 Ihr Chatverlauf, Ihre Kontaktinformationen, empfangene Dateien und sonstige Daten werden ausschließlich auf Ihrem eigenen Gerät gespeichert. Wir speichern keine Ihrer Kommunikationsdaten und haben auch keinen Zugriff darauf.
+6.2 Bitte erstellen Sie selbst Sicherungskopien Ihrer Daten. Für Datenverluste infolge von Verlust oder Beschädigung des Geräts, eines Gerätewechsels, der Deinstallation der Software oder ähnlicher Ursachen können wir keine Wiederherstellung vornehmen und übernehmen keine Haftung.
+6.3 Die Kommunikationssicherheit der Software hängt von der Sicherheit Ihrer LAN-Umgebung ab. Nutzen Sie die Software in einer vertrauenswürdigen Netzwerkumgebung und bestätigen Sie bei der Kommunikation mit wichtigen Kontakten die Identität des Gegenübers mithilfe der bereitgestellten Sicherheitsfunktionen wie dem Gerätevertrauen.
+
+7. Geistiges Eigentum
+
+7.1 Sämtliche Rechte an geistigem Eigentum an der Software sowie ihren Benutzeroberflächen, Symbolen, Code, Dokumenten und zugehörigen Materialien (einschließlich, aber nicht beschränkt auf Urheberrechte, Markenrechte und Patentrechte) stehen Beijing Wildfire Infinite Network Technology Co., Ltd. und sind gesetzlich geschützt.
+7.2 Ohne unsere schriftliche Genehmigung darf niemand die vorgenannten Inhalte des geistigen Eigentums zu irgendeinem Zweck nutzen, kopieren, verändern oder verbreiten.
+
+8. Haftungsausschluss
+
+8.1 Die Software wird „wie besehen“ und „wie verfügbar“ bereitgestellt. Im größtmöglichen gesetzlich zulässigen Umfang übernehmen wir keine ausdrücklichen oder stillschweigenden Garantien oder Zusagen hinsichtlich der Marktgängigkeit, der Eignung für einen bestimmten Zweck, der Richtigkeit, der Zuverlässigkeit, der Fehlerfreiheit oder eines ununterbrochenen Betriebs der Software.
+8.2 Für Dienstunterbrechungen, Datenverluste, Informationslecks oder sonstige Schäden, die durch Netzwerkbedingungen, Gerätekompatibilität, Stromausfälle, höhere Gewalt, Dritte oder Ihr eigenes Verhalten verursacht werden, übernehmen wir keine Haftung.
+8.3 Kommunikationsinhalte zwischen Ihnen und anderen Nutzern sowie daraus entstehende Streitigkeiten sind von den beteiligten Nutzern im gegenseitigen Einvernehmen zu klären und gesetzlich zu verantworten; soweit Fragen der Netzwerkverwaltung berührt sind, werden diese von den zuständigen Netzwerkadministratoren nach Recht und Gesetz behandelt. All dies hat mit dem Unternehmen nichts zu tun.
+8.4 Für Schäden, die dadurch entstehen, dass Sie die Software in einer nicht vertrauenswürdigen Netzwerkumgebung nutzen, Ihr Gerät nicht sorgfältig aufbewahren oder die von der Software bereitgestellten Sicherheitsfunktionen nicht verwenden, tragen Sie selbst die Verantwortung.
+8.5 Die Software kann Hinweise auf Ressourcen oder Dienste Dritter enthalten; diese Ressourcen oder Dienste werden von Dritten bereitgestellt und sind von diesen zu verantworten. Für ihre Verfügbarkeit, Sicherheit und Inhalte übernehmen wir keine Verantwortung.
+
+9. Änderung und Beendigung der Vereinbarung
+
+9.1 Wir können diese Vereinbarung nach Bedarf anpassen, um Gesetzesänderungen, behördliche Anforderungen oder Änderungen der Produktfunktionen Rechnung zu tragen; die aktualisierte Fassung wird innerhalb der Software oder auf der offiziellen Website mit Angabe des Aktualisierungsdatums veröffentlicht. Wenn Sie die Software nach Bekanntgabe einer Änderung weiter nutzen, gilt dies als Annahme der geänderten Vereinbarung; wenn Sie mit den Änderungen nicht einverstanden sind, beenden Sie die Nutzung bitte und deinstallieren Sie die Software.
+9.2 Sie können die Nutzung der Software jederzeit durch Deinstallation beenden; diese Vereinbarung endet mit dem Tag der Deinstallation. Bei einem Verstoß gegen diese Vereinbarung sind wir berechtigt, Ihnen die Nutzungslizenz zu entziehen; bereits gezahlte Gebühren (sofern vorhanden) werden nicht erstattet.
+
+10. Anwendbares Recht und Streitbeilegung
+
+10.1 Diese Vereinbarung unterliegt den Gesetzen der Volksrepublik China (für die Zwecke dieser Vereinbarung ohne die Gesetze der Sonderverwaltungsregionen Hongkong und Macao sowie der Region Taiwan).
+10.2 Streitigkeiten aus dieser Vereinbarung oder im Zusammenhang mit ihr sind von den Parteien zunächst in freundschaftlichem Einvernehmen zu lösen; scheitert eine Einigung, kann jede Partei Klage vor dem für den Sitz des Unternehmens zuständigen Volksgericht erheben.
+
+11. Kontakt
+
+Wenn Sie Fragen, Anmerkungen, Beschwerden oder Anregungen zu dieser Vereinbarung oder der Software haben, können Sie uns wie folgt kontaktieren:
+E-Mail: support@wildfirechat.cn
+
+Beijing Wildfire Infinite Network Technology Co., Ltd.

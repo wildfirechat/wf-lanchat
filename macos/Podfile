@@ -1,0 +1,69 @@
+platform :osx, '15.0'
+
+# CocoaPods analytics sends network stats synchronously affecting flutter build latency.
+ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+project 'Runner', {
+  'Debug' => :debug,
+  'Profile' => :release,
+  'Release' => :release,
+}
+
+def flutter_root
+  generated_xcode_build_settings_path = File.expand_path(File.join('..', 'Flutter', 'ephemeral', 'Flutter-Generated.xcconfig'), __FILE__)
+  unless File.exist?(generated_xcode_build_settings_path)
+    raise "#{generated_xcode_build_settings_path} must exist. If you're running pod install manually, make sure \"flutter pub get\" is executed first"
+  end
+
+  File.foreach(generated_xcode_build_settings_path) do |line|
+    matches = line.match(/FLUTTER_ROOT\=(.*)/)
+    return matches[1].strip if matches
+  end
+  raise "FLUTTER_ROOT not found in #{generated_xcode_build_settings_path}. Try deleting Flutter-Generated.xcconfig, then run \"flutter pub get\""
+end
+
+require File.expand_path(File.join('packages', 'flutter_tools', 'bin', 'podhelper'), flutter_root)
+
+flutter_macos_podfile_setup
+
+# 临时兼容：flutter_sound 的 macOS 实现存在插件名/类名不匹配问题：
+# - podspec 文件名为 taudio.podspec，内部 s.name = 'taudio'，但 Flutter 期望 pod 名为 flutter_sound
+# - 原生类名为 TaudioPlugin，但 GeneratedPluginRegistrant 期望 FlutterSoundPlugin
+# 因此生成一份名称正确的 podspec，并添加 typealias 让构建通过。
+# 该插件仅在 HarmonyOS NEXT 占位实现中使用，macOS 运行的是 DefaultChatMediaProvider，
+# 并不依赖 flutter_sound，此 workaround 仅用于避免构建失败。
+flutter_sound_macos = File.expand_path('Flutter/ephemeral/.symlinks/plugins/flutter_sound/macos', File.dirname(__FILE__))
+if File.directory?(flutter_sound_macos)
+  taudio_podspec = File.join(flutter_sound_macos, 'taudio.podspec')
+  flutter_sound_podspec = File.join(flutter_sound_macos, 'flutter_sound.podspec')
+  if File.exist?(taudio_podspec)
+    begin
+      content = File.read(taudio_podspec)
+      content = content.gsub(/s\.name\s*=\s*['"]taudio['"]/, "s.name             = 'flutter_sound'")
+      File.write(flutter_sound_podspec, content)
+
+      # 添加 FlutterSoundPlugin -> TaudioPlugin 的别名，匹配 GeneratedPluginRegistrant
+      alias_file = File.join(flutter_sound_macos, 'Classes', 'FlutterSoundPlugin.swift')
+      unless File.exist?(alias_file)
+        File.write(alias_file, "import Cocoa\n\npublic typealias FlutterSoundPlugin = TaudioPlugin\n")
+      end
+    rescue StandardError => e
+      warn "Failed to apply flutter_sound macOS workaround: #{e.message}"
+    end
+  end
+end
+
+target 'Runner' do
+  use_frameworks!
+
+  flutter_install_all_macos_pods File.dirname(File.realpath(__FILE__))
+  target 'RunnerTests' do
+    inherit! :search_paths
+  end
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    flutter_additional_macos_build_settings(target)
+  end
+end

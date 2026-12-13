@@ -1,0 +1,75 @@
+Declaração de Privacidade
+
+Data de atualização: 15 de outubro de 2026
+Data de vigência: 15 de outubro de 2026
+
+O "Wildfire LAN" (doravante denominado "este Software") é desenvolvido pela Beijing Wildfire Infinite Network Technology Co., Ltd. (doravante denominada "nós"). Temos plena consciência da importância das informações pessoais e da privacidade das comunicações. Este Software adota o conceito de design "sem servidor central, os dados não saem da rede local e sem necessidade de registro", protegendo sua privacidade ao máximo desde a arquitetura. Esta Declaração descreve integralmente a coleta, o uso, o armazenamento e a proteção das informações envolvidas neste Software; leia-a atentamente antes de usar este Software.
+
+1. Princípios Fundamentais: não coletamos nem armazenamos seus dados em nenhum servidor
+
+1.1 Este Software não possui servidor central nem sistema de registro de contas. Não coletamos, armazenamos nem processamos seus dados pessoais em nenhum servidor; este Software não integra nenhum SDK de terceiros de estatística, análise, publicidade ou rastreamento, e jamais venderemos ou compartilharemos seus dados com qualquer terceiro.
+1.2 Para que outros usuários na mesma rede local possam encontrá-lo e conectar-se a você, este Software gera e mantém persistentemente, no seu próprio dispositivo, um identificador de dispositivo (deviceId) e difunde na rede local o seu apelido, o nome do dispositivo, a foto de perfil e as informações necessárias para estabelecer conexões, como endereço de rede e porta, para que outros dispositivos da mesma rede o identifiquem e conectem-se a você. Além disso, seu histórico de conversas, arquivos e demais dados são armazenados somente no seu próprio dispositivo.
+
+2. Como este Software Coleta e Usa as Informações
+
+Este Software não coleta informações pessoais; para implementar as funcionalidades principais, processa apenas, localmente e dentro da rede local, as seguintes informações necessárias:
+
+2.1 Apelido e foto de perfil: o apelido e a foto de perfil que você definir são usados apenas para serem exibidos a outros usuários dentro da rede local, sendo difundidos na rede local para os demais dispositivos da mesma rede, e não são enviados à Internet.
+2.2 Informações de descoberta de dispositivos: este Software descobre outros dispositivos por meio de difusão UDP na rede local. O conteúdo difundido inclui apenas informações técnicas necessárias, como nome do dispositivo, apelido, foto de perfil e endereço e porta de rede para estabelecer conexões, e seu alcance fica estritamente limitado à rede local em que você se encontra.
+2.3 Mensagens e arquivos: todas as mensagens de texto, imagens, áudios e arquivos são transferidos diretamente, de ponto a ponto, entre os dispositivos das partes comunicantes, sem passar por — e sem serem enviados a — qualquer servidor de terceiros.
+2.4 Armazenamento local: seu histórico de conversas, informações de contatos, arquivos recebidos, configurações e todos os demais dados são armazenados somente no seu próprio dispositivo; nós não os detemos nem temos como acessá-los.
+2.5 Informações de denúncia: quando você usa voluntariamente a função de denúncia dentro do aplicativo, um e-mail de denúncia (contendo o conteúdo da mensagem denunciada, o identificador do dispositivo do remetente e o horário da mensagem) será enviado ao nosso endereço de e-mail; consulte a Parte 8 desta Declaração.
+
+3. Permissões do Sistema
+
+Para implementar as respectivas funcionalidades, este Software pode solicitar as seguintes permissões do sistema; você decide por si mesmo se as concede, e a recusa não afeta o uso das demais funcionalidades não relacionadas à permissão correspondente:
+
+3.1 Permissão de rede local: usada para descobrir outros dispositivos e se comunicar dentro da rede local; é a permissão essencial deste Software.
+3.2 Permissão de armazenamento/acesso a arquivos: usada para enviar e salvar as imagens e os arquivos que você escolher ativamente, bem como para salvar os arquivos recebidos.
+3.3 Permissões de câmera e galeria: usadas para capturar ou selecionar imagens e vídeos a serem enviados aos outros usuários que você indicar.
+3.4 Permissão de microfone: usada para enviar mensagens de voz e realizar chamadas de voz e vídeo.
+3.5 Permissão de notificações: usada para avisar você quando novas mensagens chegarem.
+
+As permissões acima produzem efeito apenas quando você usa a funcionalidade correspondente, e as informações processadas são usadas exclusivamente para a própria funcionalidade, sem qualquer outra finalidade.
+
+4. Requisitos do Ambiente de Rede e Responsabilidade pela Segurança
+
+4.1 Este Software se destina exclusivamente a ambientes de rede local confiáveis (como a rede doméstica gerenciada por você mesmo ou a rede corporativa gerenciada pela organização à qual você pertence). A segurança da sua rede local é de responsabilidade do administrador da rede (você mesmo, a organização à qual você pertence ou o provedor de serviços de rede); o administrador da rede tem, nos termos da lei, o direito de monitorar e gerenciar as comunicações dentro da rede.
+4.2 Não use este Software para transmitir informações sensíveis em ambientes de rede pública não confiáveis (como Wi-Fi público aberto). Se você usar este Software nesse tipo de ambiente, os riscos decorrentes, como o vazamento de informações, serão de sua exclusiva responsabilidade.
+
+5. Proteção da Segurança das Informações
+
+5.1 Como os dados são armazenados apenas no seu dispositivo, guarde-o com cuidado, defina uma senha de bloqueio de tela para o dispositivo e evite que ele seja perdido ou usado por outras pessoas sem autorização.
+5.2 Recomendamos que, ao se comunicar com contatos importantes, você use a função de confiança de dispositivos oferecida pelo Software para verificar a identidade da outra parte, evitando que dispositivos maliciosos dentro da rede local se façam passar por outrem.
+5.3 Se você perceber que o dispositivo foi perdido ou que há conexões anômalas, exclua prontamente os dados deste Software ou use a função de bloqueio e contate o seu administrador de rede para investigar os dispositivos anômalos dentro da rede.
+
+6. Seus Direitos e a Exclusão de Dados
+
+6.1 Você pode excluir a qualquer momento, dentro do Software, conversas, registros de mensagens e arquivos recebidos.
+6.2 Desinstalar este Software excluirá completamente todos os dados que ele armazenou no seu dispositivo. Como não detemos nenhum dado seu, você não precisa — nem tem como — nos solicitar a consulta, a cópia, a correção ou a exclusão de dados.
+
+7. Proteção de Menores
+
+Este Software não é destinado ativamente a menores de idade e não coleta ativamente nenhuma informação pessoal de usuários. Se você for menor de idade, use este Software sob a orientação e com o consentimento de um responsável legal.
+
+8. Denúncias e Exceções ao Compartilhamento de Informações
+
+8.1 Quando você denuncia ativamente uma mensagem por meio da função de denúncia deste Software, um e-mail de denúncia contendo o conteúdo da mensagem denunciada, o identificador do dispositivo do remetente e o horário da mensagem será enviado a support@wildfirechat.cn. Essas informações são o único conteúdo de usuário que recebemos de forma voluntária e são usadas exclusivamente para processar a sua denúncia e para aprimorar as capacidades de filtragem e bloqueio deste Software; não as usaremos para qualquer outra finalidade, nem as divulgaremos a terceiros (exceto quando houver exigência legal obrigatória em contrário).
+8.2 Em razão da ausência de servidor central, não temos o direito de acessar ou excluir qualquer conteúdo de comunicação dentro da sua rede local. Se você considerar que existe conteúdo ilegal ou irregular na rede local, apresente reclamação ao administrador da rede ou ao provedor de serviços de rede a que você está vinculado, para que ele adote as medidas cabíveis na camada de rede; se houver suspeita de crime ou de atividade ilícita, denuncie às autoridades competentes.
+
+9. Funcionalidade Opcional: Transcrição de Voz (Serviço Implantado de Forma Independente)
+
+9.1 A transcrição de voz é uma funcionalidade opcional inteiramente independente deste Software. Por padrão, essa funcionalidade não está habilitada e nenhum upload de áudio ou de mensagem de voz ocorre. Somente quando você configurar manualmente, nas configurações, o endereço de um servidor de reconhecimento de fala é que os arquivos de áudio das mensagens de voz serão enviados a esse servidor para reconhecimento; nesse caso, o áudio sai do seu dispositivo e da sua rede local.
+9.2 Esse servidor de reconhecimento é implantado e gerenciado por você mesmo, pelo seu administrador de rede ou pela organização à qual você pertence; ele não é operado nem controlado por nós, e não assumimos qualquer responsabilidade por sua segurança, disponibilidade ou práticas de tratamento de informações.
+9.3 Se a sua organização tiver implantado esse serviço, use-o estritamente conforme as políticas e as exigências da organização e conecte-se apenas ao servidor designado por ela; não use nenhum serviço de terceiros ou de origem não confiável, a fim de evitar o vazamento de informações de voz. As consequências, como o vazamento de informações, decorrentes de configuração ou uso inadequados serão de responsabilidade de quem configurou o serviço e de quem o utiliza. Recomendamos a ativação da transmissão criptografada (como HTTPS) para esse serviço.
+
+10. Atualizações desta Declaração
+
+Podemos revisar esta Declaração conforme as mudanças de funcionalidades do produto ou de leis e regulamentos; a versão atualizada será publicada dentro do Software ou no site oficial, com a data de atualização indicada. Consulte-a periodicamente para conhecer a versão mais recente. Se você continuar usando este Software após a atualização desta Declaração, isso será considerado como aceitação da Declaração atualizada.
+
+11. Fale Conosco
+
+Se você tiver qualquer dúvida, opinião ou sugestão sobre esta Declaração ou sobre a proteção de privacidade, entre em contato conosco pelos seguintes meios:
+E-mail: support@wildfirechat.cn
+
+Beijing Wildfire Infinite Network Technology Co., Ltd.

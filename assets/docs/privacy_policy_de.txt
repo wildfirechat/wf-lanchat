@@ -1,0 +1,75 @@
+Datenschutzerklärung
+
+Zuletzt aktualisiert: 15. Oktober 2026
+Datum des Inkrafttretens: 15. Oktober 2026
+
+„Wildfire LAN“ (野火邻信, nachfolgend die „Software“) wird von Beijing Wildfire Infinite Network Technology Co., Ltd. (nachfolgend „wir“) entwickelt. Wir sind uns der Bedeutung personenbezogener Daten und der Privatsphäre der Kommunikation bewusst. Die Software folgt dem Designprinzip „kein zentraler Server, Daten verlassen das LAN nicht, keine Registrierung erforderlich“ und schützt Ihre Privatsphäre auf Architekturebene in größtmöglichem Umfang. Diese Erklärung beschreibt vollständig, welche Informationen von der Software erhoben, verwendet, gespeichert und geschützt werden. Bitte lesen Sie sie vor der Nutzung der Software sorgfältig durch.
+
+1. Grundsatz: Wir erheben oder speichern Ihre Daten auf keinem Server
+
+1.1 Die Software verfügt über keinen zentralen Server und über kein Kontenregistrierungssystem. Wir erheben, speichern oder verarbeiten Ihre personenbezogenen Daten auf keinem Server. Die Software bindet keine Statistik-, Analyse-, Werbe- oder Tracking-SDKs Dritter ein und verkauft oder teilt Ihre Daten niemals an Dritte.
+1.2 Damit andere Nutzer im selben LAN Sie finden und eine Verbindung zu Ihnen aufbauen können, erzeugt die Software auf Ihrem Gerät eine Gerätekennung (deviceId), speichert sie dauerhaft lokal und sendet im LAN per Broadcast Ihren Spitznamen, Ihren Gerätenamen, Ihr Profilbild sowie die zum Verbindungsaufbau erforderlichen Netzwerkadressen und Ports, damit andere Geräte im selben Netzwerk Sie erkennen und verbinden können. Alle übrigen Daten, etwa Ihr Chatverlauf und Ihre Dateien, werden ausschließlich auf Ihrem eigenen Gerät gespeichert.
+
+2. Wie die Software Informationen erhebt und verwendet
+
+Die Software erhebt keine personenbezogenen Daten; zur Bereitstellung der Kernfunktionen verarbeitet sie die folgenden notwendigen Informationen lediglich lokal und innerhalb des LAN:
+
+2.1 Spitzname und Profilbild: Der von Ihnen festgelegte Spitzname und das Profilbild dienen ausschließlich dazu, Sie anderen Nutzern innerhalb des LAN anzuzeigen; sie werden per LAN-Broadcast an andere Geräte im selben Netzwerk übermittelt und nicht ins Internet gesendet.
+2.2 Informationen zur Geräteerkennung: Die Software erkennt andere Geräte per UDP-Broadcast im LAN. Der Broadcast enthält ausschließlich Gerätenamen, Spitznamen, Profilbilder sowie die zum Verbindungsaufbau erforderlichen technischen Informationen wie Netzwerkadressen und Ports und bleibt strikt auf Ihr LAN beschränkt.
+2.3 Chatnachrichten und Dateien: Alle Texte, Bilder, Sprachaufnahmen und Dateien werden direkt zwischen den Geräten der kommunizierenden Parteien übertragen, ohne einen Server zu durchlaufen oder auf einen Server Dritter hochgeladen zu werden.
+2.4 Lokale Speicherung: Ihr Chatverlauf, Ihre Kontaktinformationen, empfangene Dateien, Einstellungen und alle sonstigen Daten werden ausschließlich auf Ihrem eigenen Gerät gespeichert; wir besitzen keinen Zugriff auf diese Daten und können diesen auch nicht herstellen.
+2.5 Meldungen: Wenn Sie die Meldefunktion in der App aktiv nutzen, wird eine Melde-E-Mail (mit dem Inhalt der gemeldeten Nachricht, der Gerätekennung des Absenders und dem Zeitpunkt der Nachricht) an unsere E-Mail-Adresse gesendet; siehe Abschnitt 8 dieser Erklärung.
+
+3. Erläuterung der Systemberechtigungen
+
+Zur Bereitstellung der jeweiligen Funktionen kann die Software die folgenden Systemberechtigungen anfordern; über die Erteilung entscheiden Sie stets selbst, und eine verweigerte Berechtigung beeinträchtigt nicht die Nutzung der übrigen, von dieser Berechtigung unabhängigen Funktionen:
+
+3.1 Berechtigung für das lokale Netzwerk: dient der Erkennung anderer Geräte und der Kommunikation innerhalb des LAN; sie ist die zentrale, für die Software unverzichtbare Berechtigung.
+3.2 Speicher-/Dateizugriff: dient dem Versenden und Speichern von Bildern und Dateien, die Sie selbst auswählen, sowie dem Speichern empfangener Dateien.
+3.3 Kamera- und Fotoalbumzugriff: dient dem Aufnehmen oder Auswählen von Bildern und Videos zum Versenden an von Ihnen bestimmte andere Nutzer.
+3.4 Mikrofon: dient dem Versenden von Sprachnachrichten und dem Führen von Sprach-/Videoanrufen.
+3.5 Benachrichtigungen: dient dem Hinweis auf neu eingegangene Nachrichten.
+
+Die oben genannten Berechtigungen werden nur genutzt, wenn Sie die entsprechende Funktion verwenden; die dabei verarbeiteten Informationen dienen ausschließlich dieser Funktion selbst und keinem anderen Zweck.
+
+4. Anforderungen an die Netzwerkumgebung und Sicherheitsverantwortung
+
+4.1 Die Software ist ausschließlich für vertrauenswürdige LAN-Umgebungen bestimmt (etwa ein von Ihnen selbst verwaltetes Heimnetzwerk oder ein von Ihrer Einrichtung verwaltetes Büronetzwerk). Für die Sicherheit Ihres LAN ist der Netzwerkadministrator verantwortlich (Sie selbst, Ihre Einrichtung oder der Netzwerkdienstleister); dieser ist gesetzlich berechtigt, die Kommunikation im Netz zu überwachen und zu verwalten.
+4.2 Übertragen Sie in nicht vertrauenswürdigen öffentlichen Netzwerkumgebungen (etwa offene öffentliche WLANs) mit der Software keine sensiblen Informationen. Wenn Sie die Software in einer solchen Umgebung nutzen, tragen Sie die daraus entstehenden Risiken, etwa das Lecken von Informationen, selbst.
+
+5. Schutz der Informationssicherheit
+
+5.1 Da die Daten ausschließlich auf Ihrem Gerät gespeichert werden, bewahren Sie Ihr Gerät bitte sorgfältig auf, richten Sie eine Bildschirmsperre mit Passwort ein und vermeiden Sie den Verlust des Geräts oder eine unbefugte Nutzung durch Dritte.
+5.2 Wir empfehlen, bei der Kommunikation mit wichtigen Kontakten die von der Software bereitgestellte Gerätevertrauensfunktion zu nutzen, um die Identität des Gegenübers zu prüfen und bösartigen Geräten im LAN das Vortäuschen falscher Identitäten zu erschweren.
+5.3 Wenn Sie feststellen, dass Ihr Gerät verloren gegangen ist oder verdächtige Verbindungen bestehen, löschen Sie bitte umgehend die Daten der Software oder nutzen Sie die Blockierfunktion, und wenden Sie sich an Ihren Netzwerkadministrator, um das Netzwerk nach anomalen Geräten zu durchsuchen.
+
+6. Ihre Rechte und Löschung von Daten
+
+6.1 Sie können Unterhaltungen, den Nachrichtenverlauf und empfangene Dateien jederzeit innerhalb der Software löschen.
+6.2 Durch die Deinstallation der Software werden sämtliche von ihr auf Ihrem Gerät gespeicherten Daten vollständig gelöscht. Da wir keinerlei Ihrer Daten besitzen, müssen Sie bei uns keine Auskunft, Kopie, Berichtigung oder Löschung von Daten beantragen – und können dies auch nicht.
+
+7. Schutz Minderjähriger
+
+Die Software richtet sich nicht aktiv an Minderjährige und erhebt auch nicht aktiv personenbezogene Daten von Nutzern. Wenn Sie minderjährig sind, nutzen Sie die Software bitte unter Anleitung und mit Einwilligung Ihres Erziehungsberechtigten.
+
+8. Meldungen und Ausnahmen von der Weitergabe von Informationen
+
+8.1 Wenn Sie über die Meldefunktion der Software aktiv eine Nachricht melden, wird eine Melde-E-Mail mit dem Inhalt der gemeldeten Nachricht, der Gerätekennung des Absenders und dem Zeitpunkt der Nachricht an support@wildfirechat.cn gesendet. Diese Informationen sind die einzigen von Ihnen aktiv übermittelten Inhalte, die wir erhalten; sie werden ausschließlich zur Bearbeitung Ihrer Meldung sowie zur Verbesserung der Filter- und Blockierfunktionen der Software verwendet, nicht für sonstige Zwecke und nicht an Dritte weitergegeben (soweit nicht gesetzlich zwingend vorgeschrieben).
+8.2 Da die Software ohne zentralen Server arbeitet, sind wir nicht berechtigt, auf Kommunikationsinhalte in Ihrem LAN zuzugreifen oder sie zu löschen. Wenn Sie der Ansicht sind, dass sich in Ihrem LAN rechtswidrige Inhalte befinden, richten Sie Ihre Beschwerde bitte an den Administrator Ihres Netzwerks oder an den Netzwerkdienstleister, damit dieser auf Netzwerkebene tätig wird; bei Verdacht auf Straftaten oder Rechtsverstöße wenden Sie sich bitte an die zuständigen Behörden.
+
+9. Optionale Funktion: Transkription von Sprachnachrichten (selbst bereitgestellter Dienst)
+
+9.1 Die Transkription von Sprachnachrichten ist eine vollständig unabhängige, optionale Funktion. Standardmäßig ist sie nicht aktiviert, und es findet keinerlei Upload von Audio- oder Sprachnachrichten statt. Erst wenn Sie in den Einstellungen manuell die Adresse eines Spracherkennungsservers konfigurieren, werden die Audiodateien Ihrer Sprachnachrichten zur Erkennung an diesen Server gesendet; in diesem Fall verlassen die Audiodaten Ihr Gerät und Ihr LAN.
+9.2 Dieser Erkennungsserver wird von Ihrer Einrichtung, Ihrem Netzwerkadministrator oder Ihnen selbst aufgebaut und verwaltet; er wird nicht von uns betrieben oder kontrolliert, und wir übernehmen keine Verantwortung für seine Sicherheit, Verfügbarkeit und den Umgang mit den Informationen.
+9.3 Wenn Ihre Einrichtung diesen Dienst bereitstellt, nutzen Sie ihn bitte strikt gemäß den Vorgaben und Richtlinien Ihrer Einrichtung und verbinden Sie sich ausschließlich mit dem von der Einrichtung bezeichneten Server; verwenden Sie keine Dienste Dritter oder aus unbekannten Quellen, um ein Lecken von Sprachinformationen zu vermeiden. Für Folgen einer unsachgemäßen Konfiguration oder Nutzung, etwa das Lecken von Informationen, tragen derjenige, der den Dienst bereitstellt, und der Nutzer selbst die Verantwortung. Wir empfehlen, für diesen Dienst eine verschlüsselte Übertragung zu aktivieren (etwa HTTPS).
+
+10. Aktualisierung dieser Erklärung
+
+Wir können diese Erklärung nach Bedarf anpassen, um Änderungen der Produktfunktionen oder der Gesetze und Vorschriften Rechnung zu tragen; die aktualisierte Fassung wird innerhalb der Software oder auf der offiziellen Website mit Angabe des Aktualisierungsdatums veröffentlicht. Bitte informieren Sie sich regelmäßig über die jeweils aktuelle Fassung. Wenn Sie die Software nach einer Aktualisierung dieser Erklärung weiter nutzen, gilt dies als Annahme der aktualisierten Erklärung.
+
+11. Kontakt
+
+Wenn Sie Fragen, Anmerkungen oder Anregungen zu dieser Erklärung oder zum Datenschutz haben, können Sie uns wie folgt kontaktieren:
+E-Mail: support@wildfirechat.cn
+
+Beijing Wildfire Infinite Network Technology Co., Ltd.

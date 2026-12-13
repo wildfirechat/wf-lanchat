@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "野火邻信";
+"CFBundleName" = "野火邻信";
+"NSLocalNetworkUsageDescription" = "野火邻信需要在本地网络中发现其他设备和发送消息";
+"NSCameraUsageDescription" = "野火邻信需要访问相机以拍摄照片发送给对方";
+"NSMicrophoneUsageDescription" = "野火邻信需要访问麦克风以录制语音消息";
+"NSPhotoLibraryUsageDescription" = "野火邻信需要访问相册以选择图片发送给对方";

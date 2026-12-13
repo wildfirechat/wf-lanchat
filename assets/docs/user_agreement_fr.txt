@@ -1,0 +1,75 @@
+Contrat d'utilisation
+
+Dernière mise à jour : 15 octobre 2026
+Date d'entrée en vigueur : 15 octobre 2026
+
+Bienvenue dans « Wildfire LAN » (ci-après le « Logiciel »). Le Logiciel est développé et fourni par Beijing Wildfire Infinite Network Technology Co., Ltd. (ci-après « nous » ou la « Société »). Veuillez lire attentivement et comprendre pleinement l'intégralité du présent Contrat avant d'utiliser le Logiciel, en particulier les dispositions relatives aux exigences concernant l'environnement réseau, à la responsabilité de l'utilisateur et à la limitation de responsabilité. En téléchargeant, installant ou utilisant le Logiciel, vous reconnaissez avoir lu et accepté l'ensemble des dispositions du présent Contrat ; si vous n'acceptez pas une quelconque partie du présent Contrat, veuillez cesser immédiatement l'installation et l'utilisation du Logiciel et le désinstaller.
+
+1. Description du Logiciel et de son architecture
+
+1.1 Le Logiciel est un outil de messagerie instantanée destiné à être utilisé au sein d'un réseau local (LAN, c'est-à-dire un même environnement réseau). Le Logiciel ne repose sur aucun serveur central et ne comporte aucun système d'enregistrement de comptes ; les parties communicantes établissent une connexion directe au sein du réseau local pour communiquer.
+1.2 Les principales fonctionnalités du Logiciel comprennent : la découverte automatique des appareils au sein du réseau local, les messages texte, image, voix et fichier en tête-à-tête, les discussions de groupe, les appels audio et vidéo, ainsi que le transfert de fichiers.
+1.3 Le Logiciel ne dépend d'aucun serveur Internet : le contenu des communications ne quitte pas le réseau local auquel vous êtes connecté et n'est téléversé ni vers nos serveurs ni vers ceux d'un quelconque tiers. Seule exception : les services optionnels que vous ou votre unité configurez vous-mêmes conformément à vos propres règles (tel qu'un serveur de transcription vocale), comme détaillé dans la « Politique de confidentialité ».
+
+2. Licence d'utilisation
+
+2.1 Nous vous accordons une licence personnelle, non exclusive, non cessible, révocable et ne pouvant faire l'objet d'une sous-licence, vous autorisant uniquement à installer et à utiliser le Logiciel sur des appareils dont vous êtes légalement propriétaire, et uniquement aux fins prévues par le présent Contrat.
+2.2 Sans notre autorisation écrite, vous ne pouvez procéder à l'ingénierie inverse, à la décompilation ou au désassemblage du Logiciel (sauf dans les cas expressément permis par la loi applicable), ni modifier, traduire, louer, vendre, distribuer ou concéder en sous-licence le Logiciel ou l'une quelconque de ses parties, ni utiliser le Logiciel pour fournir des services de communication à caractère commercial.
+
+3. Exigences relatives à l'environnement réseau et conditions d'utilisation (disposition importante)
+
+3.1 Le Logiciel est uniquement destiné à être utilisé dans des environnements de réseau local de confiance, tels qu'un réseau domestique géré par vous-même ou un réseau professionnel géré par votre unité. Vous reconnaissez et acceptez que l'administrateur de votre réseau local (vous-même, le service informatique ou d'administration réseau de votre unité, ou le fournisseur de services réseau) a le droit, conformément à la loi, d'effectuer une surveillance et une gestion nécessaires des communications au sein de ce réseau.
+3.2 Veuillez ne pas utiliser le Logiciel pour transmettre des informations sensibles dans des environnements réseau publics non fiables (tels que les réseaux Wi-Fi publics ouverts ou les réseaux inconnus ou de source douteuse). Si vous persistez à utiliser le Logiciel dans de tels environnements, vous assumez seul l'ensemble des risques et pertes en découlant.
+3.3 Veuillez configurer et utiliser correctement les stratégies de sécurité de votre réseau (telles que le contrôle d'accès au réseau et le contrôle des accès). Nous déclinons toute responsabilité pour toute conséquence résultant de problèmes de sécurité inhérents à l'environnement du réseau local lui-même (y compris, sans s'y limiter, l'écoute du réseau, l'accès d'appareils malveillants ou les mesures de gestion prises légalement par l'administrateur du réseau), ces problèmes ne constituant pas un défaut du Logiciel lui-même.
+
+4. Conduite de l'utilisateur et contenu généré par l'utilisateur
+
+4.1 Vous vous engagez à respecter les lois et règlements de votre pays ou région ainsi que l'ordre public et les bonnes mœurs, et à ne pas utiliser le Logiciel pour envoyer ou diffuser le contenu suivant, ni à vous livrer aux comportements suivants :
+(1) un contenu illégal ou contraire aux règlements, portant atteinte à la sécurité nationale, ou portant atteinte à la propriété intellectuelle, au droit à la vie privée, au droit à l'honneur ou à d'autres droits et intérêts légitimes d'autrui ;
+(2) un contenu obscène, pornographique, violent, terroriste, lié au jeu de hasard, frauduleux, injurieux, diffamatoire, harcelant ou constitutif de pourriel ;
+(3) des comportements perturbant ou endommageant le fonctionnement normal d'autres appareils ou du réseau au sein du réseau local ;
+(4) toute autre activité interdite par les lois et règlements.
+4.2 Le Logiciel est un outil de communication directe entre utilisateurs. En l'absence de serveur central, nous ne sommes techniquement pas en mesure, et n'avons juridiquement pas le droit, d'examiner, de filtrer, d'intercepter ou de supprimer un quelconque contenu envoyé par le biais du Logiciel. Le contenu que vous envoyez ou diffusez, ainsi que l'ensemble des responsabilités juridiques en découlant, vous incombent exclusivement.
+4.3 Nous nous opposons à toute forme d'abus. Le Logiciel intègre des fonctionnalités telles que le filtrage des contenus indésirables et le blocage d'utilisateurs ; veuillez faire bon usage de ces fonctionnalités pour protéger vos propres droits et intérêts.
+
+5. Signalement, blocage et canaux de réclamation
+
+5.1 Signalement dans l'application : vous pouvez appuyer longuement sur n'importe quel message pour le signaler. L'e-mail de signalement (contenant le contenu du message signalé, l'identifiant de l'appareil de l'expéditeur et l'heure du message) est envoyé à support@wildfirechat.cn et n'est utilisé que pour traiter votre signalement et pour améliorer les capacités de filtrage et de blocage du Logiciel. Nous nous engageons à y répondre dans un délai raisonnable (généralement sous 24 heures).
+5.2 Précisions importantes concernant la suppression de contenus et les réclamations : en l'absence de serveur central, l'ensemble de vos données de communication est conservé uniquement sur votre propre appareil et sur celui de votre correspondant ; nous n'avons le droit d'accéder à, d'examiner ou de supprimer aucun contenu au sein de votre réseau local, et nous ne sommes pas en mesure de bannir un quelconque utilisateur du réseau local. Si vous constatez la présence de contenus illégaux au sein du réseau, veuillez le signaler à l'administrateur de votre réseau ou à votre fournisseur de services réseau, afin qu'il en gère le contenu au niveau du réseau ; si des infractions ou des crimes sont susceptibles d'être commis, vous avez le droit de les dénoncer aux autorités compétentes. Nous fournirons, dans la mesure de nos moyens, toute assistance utile (par exemple en vous guidant dans l'utilisation de la fonction de blocage).
+5.3 Blocage des utilisateurs abusifs : vous pouvez bloquer n'importe quel utilisateur à tout moment. Après le blocage, vous ne recevrez plus aucun message de cet utilisateur et vous pouvez le débloquer à tout moment. Le blocage ne prend effet que sur l'appareil local ; vous pouvez exporter les éléments de preuve pertinents et les transmettre à l'administrateur de votre réseau, afin qu'il prenne à l'encontre de l'appareil concerné les mesures appropriées au niveau du réseau.
+
+6. Données et contenus
+
+6.1 Votre historique de discussions, vos informations de contacts, les fichiers reçus et vos autres données sont stockés uniquement sur votre propre appareil. Nous ne stockons aucune de vos données de communication et n'y avons aucun accès.
+6.2 Veuillez effectuer vous-même des sauvegardes de vos données. Nous ne pouvons pas restaurer les données perdues en raison de la perte, de l'endommagement ou du remplacement de l'appareil, de la désinstallation du Logiciel ou d'autres causes similaires, et nous déclinons toute responsabilité à cet égard.
+6.3 La sécurité des communications du Logiciel dépend de la sécurité de votre environnement réseau local. Veuillez utiliser le Logiciel dans un environnement réseau de confiance et, lorsque vous communiquez avec des contacts importants, utiliser les fonctionnalités de sécurité fournies par le Logiciel, telles que la confiance des appareils, afin de vérifier l'identité de votre correspondant.
+
+7. Propriété intellectuelle
+
+7.1 L'ensemble des droits de propriété intellectuelle relatifs au Logiciel et à ses interfaces, icônes, codes, documentations et supports associés (y compris, sans s'y limiter, les droits d'auteur, les marques et les brevets) appartient à Beijing Wildfire Infinite Network Technology Co., Ltd. et est protégé par les lois et règlements.
+7.2 Sans notre autorisation écrite, nul n'est autorisé à utiliser, copier, modifier ou diffuser les contenus de propriété intellectuelle susmentionnés à quelque fin que ce soit.
+
+8. Clause de non-responsabilité
+
+8.1 Le Logiciel est fourni « en l'état » et « selon disponibilité ». Dans toute la mesure permise par la loi, nous n'accordons aucune garantie ou assurance, expresse ou implicite, quant à la qualité marchande du Logiciel, à son adéquation à un usage particulier, à son exactitude, sa fiabilité, son absence d'erreurs ou son fonctionnement ininterrompu.
+8.2 Nous déclinons toute responsabilité en cas d'interruption de service, de perte de données, de fuite d'informations ou d'autres préjudices résultant de l'environnement réseau, de la compatibilité des appareils, d'une panne d'électricité, d'un cas de force majeure, de causes imputables à des tiers ou de causes qui vous sont imputables.
+8.3 Le contenu des communications entre vous et d'autres utilisateurs, ainsi que tout litige en découlant, sont réglés par les utilisateurs concernés, qui en assument la responsabilité juridique conformément à la loi ; les questions relevant de la gestion du réseau sont traitées, conformément à la loi, par les administrateurs des réseaux concernés. Tout ceci est sans rapport avec la Société.
+8.4 Les pertes résultant de votre utilisation du Logiciel dans des environnements réseau non fiables, d'un défaut de conservation appropriée de votre appareil ou du non-recours aux fonctionnalités de sécurité fournies par le Logiciel vous incombent exclusivement.
+8.5 Le Logiciel peut contenir des descriptions renvoyant à des ressources ou services de tiers ; ces ressources ou services sont fournis et pris en charge par des tiers, et nous déclinons toute responsabilité quant à leur disponibilité, leur sécurité et leur contenu.
+
+9. Modification et résiliation du Contrat
+
+9.1 Nous pouvons réviser le présent Contrat en temps opportun en fonction des lois et règlements, des exigences réglementaires ou de l'évolution des fonctionnalités du produit ; la version mise à jour sera publiée au sein du Logiciel ou sur le site officiel, avec sa date de mise à jour. Le fait de continuer à utiliser le Logiciel après la publication de la modification du Contrat vaut acceptation du Contrat modifié ; si vous n'acceptez pas la modification, veuillez cesser d'utiliser le Logiciel et le désinstaller.
+9.2 Vous pouvez cesser à tout moment d'utiliser le Logiciel en le désinstallant ; le présent Contrat prend fin à compter de la date de désinstallation. En cas de violation du présent Contrat de votre part, nous nous réservons le droit de mettre fin à la licence d'utilisation du Logiciel qui vous est accordée, sans remboursement d'éventuels frais déjà payés.
+
+10. Droit applicable et règlement des litiges
+
+10.1 La conclusion, l'entrée en vigueur, l'exécution et l'interprétation du présent Contrat, ainsi que le règlement des litiges en découlant, sont régis par le droit de la République populaire de Chine (à l'exclusion, pour les besoins du présent Contrat, du droit des régions administratives spéciales de Hong Kong et Macao ainsi que de la région de Taïwan).
+10.2 Tout litige né du présent Contrat ou en relation avec celui-ci doit d'abord être réglé à l'amiable entre les parties ; à défaut d'accord amiable, chacune des parties peut saisir le tribunal populaire compétent du ressort du siège de la Société.
+
+11. Nous contacter
+
+Pour toute question, remarque, réclamation ou suggestion concernant le présent Contrat ou le Logiciel, vous pouvez nous contacter par les moyens suivants :
+E-mail : support@wildfirechat.cn
+
+Beijing Wildfire Infinite Network Technology Co., Ltd.

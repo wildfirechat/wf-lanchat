@@ -1,0 +1,32 @@
+# CI：静态检查 + 单元测试
+#
+# 说明：主仓库当前托管在 Gitee（可用 Gitee Go / 自建 CI 跑同样命令）；
+# 如果同步到 GitHub，本 workflow 会自动生效。本地等价命令：
+#   flutter pub get && dart analyze lib && flutter test
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  analyze-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: pub get
+        run: flutter pub get
+
+      - name: analyze
+        run: dart analyze lib
+
+      - name: test
+        run: flutter test

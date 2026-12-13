@@ -1,0 +1,47 @@
+{
+  "app": {
+    // 开源仓库不包含签名材料：请用 DevEco Studio 的
+    // File → Project Structure → Signing Configs 自动生成（会写回本文件）。
+    "signingConfigs": [],
+    "products": [
+      {
+        "name": "default",
+        "compatibleSdkVersion": "5.1.0(18)",
+        "runtimeOS": "HarmonyOS",
+        "targetSdkVersion": "6.0.0(20)",
+        "buildOption": {
+          "strictMode": {
+            // sqlite3_flutter_libs 的鸿蒙 native 库是 Bytecode HAR，
+            // 要求开启规范化 OHMUrl（否则 GenerateLoaderJson 报 00306046）
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "profile"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

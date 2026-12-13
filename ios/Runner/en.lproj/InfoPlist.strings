@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "WFLanChat";
+"CFBundleName" = "WFLanChat";
+"NSLocalNetworkUsageDescription" = "WFLanChat needs access to the local network to discover other devices and send messages.";
+"NSCameraUsageDescription" = "WFLanChat needs access to the camera to take photos and send them to others.";
+"NSMicrophoneUsageDescription" = "WFLanChat needs access to the microphone to record voice messages.";
+"NSPhotoLibraryUsageDescription" = "WFLanChat needs access to your photo library to choose photos to send to others.";

@@ -1,0 +1,75 @@
+Privacy Policy
+
+Last updated: October 15, 2026
+Effective date: October 15, 2026
+
+"Wildfire LAN" (the "Software") is developed by Beijing Wildfire Infinite Network Technology Co., Ltd. ("we" or "us"). We fully understand the importance of personal information and communication privacy. The Software is built around the design philosophy of "no central server, data never leaves the LAN, no registration required", protecting your privacy at the architectural level. This Policy fully explains how the Software collects, uses, stores and protects information; please read it carefully before using the Software.
+
+1. Fundamental Principle: We Do Not Collect or Store Your Data on Any Server
+
+1.1 The Software has no central server and no account registration system. We do not collect, store or process your personal data on any server; the Software integrates no third-party analytics, advertising or tracking SDKs; and we will never sell or share your data with any third party.
+1.2 To enable other users on the same LAN to discover you and establish connections with you, the Software generates and persists a device identifier (deviceId) locally on your device, and broadcasts your nickname, device name, avatar and the necessary information for establishing connections (such as network address and port) within the LAN, so that other devices on the same network can identify and connect to you. Apart from this, your chat history, files and other data are stored only on your own device.
+
+2. How the Software Collects and Uses Information
+
+The Software does not collect personal information; it only processes the following necessary information locally and within the LAN to implement its core features:
+
+2.1 Nickname and avatar: the nickname and avatar you set are used only to present you to other users within the LAN, are broadcast to other devices on the same network, and are never sent to the Internet.
+2.2 Device discovery information: the Software discovers other devices via LAN UDP broadcast. The broadcast contains only your device name, nickname, avatar and the technical information necessary to establish connections (such as network address and port), and its propagation is strictly confined to the LAN you are on.
+2.3 Chat messages and files: all text, images, voice messages and files are transferred directly between the devices of the communicating parties, without passing through or being uploaded to any third-party server.
+2.4 Local storage: your chat history, contacts, received files, settings and all other data are stored only on your own device; we do not hold, and have no access to, any of the above data.
+2.5 Reporting information: when you voluntarily use the in-app reporting feature, a report email (containing the reported message content, the sender's device identifier and the message time) will be sent to our email address; see Section 8 of this Policy for details.
+
+3. System Permissions
+
+To implement the corresponding features, the Software may request the following system permissions; whether to grant each permission is entirely up to you, and declining a permission does not affect your use of features unrelated to that permission:
+
+3.1 Local network permission: used to discover other devices and communicate within the LAN; this is the core permission essential to the Software.
+3.2 Storage / file access permission: used to send and save images and files you actively select, and to save received files.
+3.3 Camera and photo library permissions: used to take or select images and videos and send them to the other users you specify.
+3.4 Microphone permission: used to send voice messages and make voice/video calls.
+3.5 Notification permission: used to alert you when new messages arrive.
+
+The above permissions take effect only when you use the corresponding feature, and the information processed is used solely for that feature and for no other purpose.
+
+4. Network Environment Requirements and Security Responsibilities
+
+4.1 The Software is intended solely for trusted LAN environments (such as a home network managed by you personally or an office network managed by your organization). The security of the LAN you are on is maintained by the network administrator (you yourself, your organization, or the network service provider); the network administrator has the right under applicable law to monitor and manage communications within the network.
+4.2 Do not use the Software to transmit sensitive information over untrusted public network environments (such as open public Wi-Fi). If you use the Software in such network environments, all risks arising therefrom — including the risk of information leakage — shall be borne by you alone.
+
+5. Information Security Protection
+
+5.1 As data is stored only on your device, please keep your device secure, set a lock-screen password for it, and avoid device loss or unauthorized use by others.
+5.2 We recommend that you use the device trust feature provided by the Software to verify the identity of important contacts when communicating with them, preventing malicious devices on the LAN from impersonating them.
+5.3 If you discover that your device is lost or that there are abnormal connections, please promptly delete the Software's data or use the blocking feature, and contact your network administrator to investigate abnormal devices on the network.
+
+6. Your Rights and Data Deletion
+
+6.1 You may delete conversations, message history and received files within the Software at any time.
+6.2 Uninstalling the Software will completely delete all data stored on your device by the Software. As we hold none of your data, you do not need to — and cannot — request us to access, copy, correct or delete data.
+
+7. Protection of Minors
+
+The Software does not actively provide services to minors, nor does it actively collect any user personal information. If you are a minor, please use the Software under the guidance and with the consent of your guardian.
+
+8. Reporting and the Exception to Information Sharing
+
+8.1 When you proactively report a message through the Software's reporting feature, a report email containing the reported message content, the sender's device identifier and the message time will be sent to support@wildfirechat.cn. This information is the only user content we receive that you voluntarily provide; it is used solely to process your report and to improve the Software's filtering and blocking capabilities; we will not use it for any other purpose, nor will we disclose it to any third party (except as otherwise mandatorily required by laws and regulations).
+8.2 As the Software has no central server, we have no right to access or delete any communication content within your LAN. If you believe there is illegal or unlawful content on the LAN, please complain to the administrator of your network or the network service provider, who will handle it at the network level; if a crime is suspected, please report it to the competent authorities.
+
+9. Optional Feature: Voice Transcription (Independently Deployed Service)
+
+9.1 Voice transcription is an optional feature that is completely independent of the Software. By default this feature is not enabled, and no audio or voice message is uploaded at all. Only after you manually configure a speech recognition server address in the settings will the audio files of your voice messages be sent to that server for recognition; in that case, the audio leaves your device and your LAN.
+9.2 That recognition server is built, deployed and managed by your organization, your network administrator or you yourself; it is not operated or controlled by us, and we assume no liability for its security, availability or information handling practices.
+9.3 If your organization has deployed this service, please use it strictly in accordance with your organization's policies and requirements, and connect only to the server designated by your organization; do not use any third-party or untrusted service, so as to avoid leakage of voice information. Any consequences — such as information leakage — arising from improper configuration or use shall be borne by the party who configured the service and by the users themselves. We recommend enabling encrypted transmission (such as HTTPS) for this service.
+
+10. Updates to This Policy
+
+We may revise this Policy from time to time in accordance with changes in product features or laws and regulations. The updated Policy will be published within the Software or on the official website, with the update date indicated. Please check periodically for the latest version. Your continued use of the Software after this Policy is updated constitutes acceptance of the updated Policy.
+
+11. Contact Us
+
+If you have any questions, comments or suggestions regarding this Policy or privacy protection, please contact us:
+Email: support@wildfirechat.cn
+
+Beijing Wildfire Infinite Network Technology Co., Ltd.

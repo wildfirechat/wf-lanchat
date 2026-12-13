@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=@APP_NAME_EN@
+Name[zh_CN]=@APP_NAME_ZH@
+GenericName=LAN Instant Messenger
+GenericName[zh_CN]=局域网即时通信
+Comment=@APP_COMMENT@
+Keywords=chat;im;lan;局域网;聊天;
+Exec=@EXEC_PATH@ %U
+Icon=@APP_ID@
+Terminal=false
+StartupNotify=true
+StartupWMClass=@APP_ID@
+Categories=Network;InstantMessaging;Chat;

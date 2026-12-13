@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=WFLanChat
+Comment=无中心服务器局域网聊天工具
+Exec=wflanchat
+Icon=cn.wildfirechat.lanchat
+Type=Application
+Categories=Network;InstantMessaging;
+Terminal=false
+StartupWMClass=cn.wildfirechat.lanchat

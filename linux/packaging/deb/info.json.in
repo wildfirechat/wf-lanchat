@@ -1,0 +1,19 @@
+{
+  "appid": "@APP_ID@",
+  "name": "@APP_NAME_ZH@",
+  "version": "@STORE_VERSION@",
+  "arch": ["@ARCH@"],
+  "permissions": {
+    "autostart": false,
+    "notification": true,
+    "trayicon": true,
+    "clipboard": true,
+    "account": false,
+    "bluetooth": false,
+    "camera": true,
+    "audio_record": true,
+    "installed_apps": false
+  },
+  "support-plugins": [],
+  "plugins": []
+}
