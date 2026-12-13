@@ -14,7 +14,11 @@
 | Linux arm64 | `linux-arm64/cn.wildfirechat.lanchat_1.0.1-7_arm64.deb` | 标准 deb（`/opt/apps/...` 布局，`dpkg -i` 安装） |
 | Linux arm64 | `linux-arm64/WFLanChat-1.0.1-7-linux-arm64.tar.gz` | 免安装，解压即用 |
 | Linux arm64 | `linux-arm64/WFLanChat-1.0.1-linux-arm64.AppImage` | AppImage（`chmod +x` 后直接运行） |
-| 校验 | `SHA256SUMS.txt`、`android/android-SHA256SUMS.txt`、`linux-arm64/linux-arm64-SHA256SUMS.txt` | SHA-256 校验和 |
+| Linux amd64 | `linux-amd64/cn.wildfirechat.lanchat_1.0.1-7_amd64.deb` | 标准 deb（x86_64） |
+| Linux amd64 | `linux-amd64/WFLanChat-1.0.1-7-linux-amd64.tar.gz` | 免安装（x86_64） |
+| Linux amd64 | `linux-amd64/WFLanChat-1.0.1-linux-amd64.AppImage` | AppImage（x86_64） |
+| Windows | `WFLanChat-Setup-1.0.1.exe` | Inno Setup 安装程序（11 种语言，含 flameshot 与 VC 运行时检测） |
+| 校验 | `SHA256SUMS.txt`、`android/android-SHA256SUMS.txt`、`linux-arm64/linux-arm64-SHA256SUMS.txt`、`linux-amd64/linux-amd64-SHA256SUMS.txt` | SHA-256 校验和 |
 
 ## 构建命令
 
@@ -30,6 +34,14 @@ tool/docker/build_generic.sh
 网络受限时用环境变量指定代理/镜像（脚本/文档中不写死地址）：
 `GITHUB_PROXY`、`FLUTTER_STORAGE_BASE_URL`、`PUB_HOSTED_URL`、`DART_SDK_BASE_URL`、
 `HTTP_PROXY` / `HTTPS_PROXY` / `NO_PROXY`。
+
+- `tool/docker/build_generic.sh` 默认构建宿主机架构；跨架构构建：
+  `tool/docker/build_generic.sh --arch amd64`（arm64 宿主机上需要 QEMU：
+  `docker run --privileged --rm tonistiigi/binfmt --install amd64`）；
+- 已知限制：AppImage 的运行时在文件头 e_ident 里带 `AI` 标记，会让 QEMU binfmt
+  的匹配规则失效（`Exec format error`），所以在 arm64 宿主机上构建 **amd64 AppImage**
+  时是「arm64 容器里跑 aarch64 版 appimagetool + x86_64 runtime」交叉打包的
+  （产物本身在真实 x86_64 Linux 上运行没有问题）。
 
 ## 注意
 
