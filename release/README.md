@@ -14,9 +14,9 @@
 | Linux arm64 | `linux-arm64/cn.wildfirechat.lanchat_1.0.1-7_arm64.deb` | 标准 deb（`/opt/apps/...` 布局，`dpkg -i` 安装） |
 | Linux arm64 | `linux-arm64/WFLanChat-1.0.1-7-linux-arm64.tar.gz` | 免安装，解压即用 |
 | Linux arm64 | `linux-arm64/WFLanChat-1.0.1-linux-arm64.AppImage` | AppImage（`chmod +x` 后直接运行） |
-| Linux amd64 | `linux-amd64/cn.wildfirechat.lanchat_1.0.1-7_amd64.deb` | 标准 deb（x86_64） |
-| Linux amd64 | `linux-amd64/WFLanChat-1.0.1-7-linux-amd64.tar.gz` | 免安装（x86_64） |
-| Linux amd64 | `linux-amd64/WFLanChat-1.0.1-linux-amd64.AppImage` | AppImage（x86_64） |
+| Linux amd64 | `linux-amd64/cn.wildfirechat.lanchat_1.0.1-7_amd64.deb` | 标准 deb（x86_64，**银河麒麟 V10 SP1 原生构建**） |
+| Linux amd64 | `linux-amd64/WFLanChat-1.0.1-7-linux-amd64.tar.gz` | 免安装（x86_64，原生构建） |
+| Linux amd64 | `linux-amd64/WFLanChat-1.0.1-linux-amd64.AppImage` | AppImage（x86_64，原生构建） |
 | Windows | `WFLanChat-Setup-1.0.1.exe` | Inno Setup 安装程序（11 种语言，含 flameshot 与 VC 运行时检测） |
 | 校验 | `SHA256SUMS.txt`、`android/android-SHA256SUMS.txt`、`linux-arm64/linux-arm64-SHA256SUMS.txt`、`linux-amd64/linux-amd64-SHA256SUMS.txt` | SHA-256 校验和 |
 
@@ -38,10 +38,16 @@ tool/docker/build_generic.sh
 - `tool/docker/build_generic.sh` 默认构建宿主机架构；跨架构构建：
   `tool/docker/build_generic.sh --arch amd64`（arm64 宿主机上需要 QEMU：
   `docker run --privileged --rm tonistiigi/binfmt --install amd64`）；
-- 已知限制：AppImage 的运行时在文件头 e_ident 里带 `AI` 标记，会让 QEMU binfmt
-  的匹配规则失效（`Exec format error`），所以在 arm64 宿主机上构建 **amd64 AppImage**
-  时是「arm64 容器里跑 aarch64 版 appimagetool + x86_64 runtime」交叉打包的
-  （产物本身在真实 x86_64 Linux 上运行没有问题）。
+- amd64 产物已在 **银河麒麟 V10 SP1（x86_64，glibc 2.31 / GTK 3.24.23）** 上原生构建并验证：
+  `file` 均为 ELF x86-64、deb `Architecture: amd64`、`ldd` 无缺失库，
+  AppImage/deb 二进制在 `xvfb` 下无头启动正常（窗口创建、中文字体加载成功）。
+- 已知限制（仅影响「在 arm64 机器上用 QEMU 模拟打 amd64 包」）：AppImage 运行时在
+  ELF 头 e_ident 里带 `AI` 标记，会让 QEMU binfmt 匹配失效（`Exec format error`），
+  需用「arm64 容器里跑 aarch64 版 appimagetool + x86_64 runtime」交叉打包；
+  release 里的 amd64 包是麒麟机器原生构建的，没有这个问题。
+- 在麒麟桌面运行提示：AppImage 需要 FUSE（`libfuse2`）或加
+  `--appimage-extract-and-run`；首次运行若被 KYSEC 拦截，在桌面上选择「允许运行」，
+  或临时 `sudo setstatus -f exectl warning`。
 
 ## 注意
 
