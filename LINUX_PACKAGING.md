@@ -399,3 +399,28 @@ tool/docker/build_generic.sh --rebuild             # 强制重建构建镜像
   - `HTTP_PROXY` / `HTTPS_PROXY` / `NO_PROXY`（标准代理；容器需能访问到该代理地址）
 - 注意：`flameshot` 截图工具来自本机 `native_tools/linux/`（该目录不随仓库分发），
   没有时打出的包不含内置截图工具，其余功能不受影响。
+
+### 14.2 跨架构构建（arm64 Mac 上打 x86_64 包）
+
+Flutter Linux 桌面构建**不支持交叉编译**，必须在目标架构的 Linux 环境里原生构建。
+在 Apple Silicon 上构建 x86_64 包的做法是让 Docker 跑 `linux/amd64` 容器（QEMU/Rosetta 模拟），
+脚本已支持：
+
+```bash
+# 一次性：给 Docker 注册 amd64 模拟（QEMU，通用）
+docker run --privileged --rm tonistiigi/binfmt --install amd64
+
+# arm64 宿主机 → amd64 目标包
+tool/docker/build_generic.sh --arch amd64
+```
+
+- 脚本会自动给 `docker build` / `docker run` 加 `--platform linux/amd64`，
+  镜像也按架构分开（`wflan-linux-builder:arm64` / `:amd64`）；
+- 产物同样是 `dist/` 下的 deb + tar.gz + AppImage（架构名 `amd64`）；
+- **速度**：QEMU 用户态模拟实测约为原生 3~5 倍耗时（shell 基准 0.34s → 1.23s），
+  首次完整构建预计 30~45 分钟（镜像 apt 阶段最慢），之后复用镜像约 15~25 分钟；
+- 若想快很多：让 colima 启用 Rosetta（需重启 colima，会重启现有容器）：
+  `colima stop && colima start --vz-rosetta`，之后跨架构构建接近原生速度；
+- 更省事的替代：把 x86_64 打包交给 **GitHub Actions 的 ubuntu-latest（原生 x86_64）**，
+  在 CI 里跑 `tool/linux_build_deb.sh --variant generic` + `tool/build_appimage.sh` 即可，
+  见 `release/README.md` 的构建命令与 `.github/workflows/`。

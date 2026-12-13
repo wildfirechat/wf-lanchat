@@ -83,6 +83,30 @@ case "$ARCH" in
 esac
 command -v docker >/dev/null 2>&1 || { echo "找不到 docker" >&2; exit 1; }
 
+# 目标平台与跨架构判定（arm64 Mac 上构建 amd64 包时走 QEMU/Rosetta 模拟）
+HOST_ARCH=""
+case "$(uname -m)" in
+  x86_64|amd64) HOST_ARCH=amd64 ;;
+  aarch64|arm64) HOST_ARCH=arm64 ;;
+esac
+DOCKER_PLATFORM="linux/${ARCH}"
+CROSS_ARCH=0
+[[ -n "$HOST_ARCH" && "$HOST_ARCH" != "$ARCH" ]] && CROSS_ARCH=1
+
+if [[ "$CROSS_ARCH" == "1" ]]; then
+  # 用本地已有的 alpine 镜像做一次快速探测；没有模拟支持时给出明确指引
+  if ! docker run --rm --platform "${DOCKER_PLATFORM}" alpine:3.20 true >/dev/null 2>&1; then
+    cat >&2 <<'HINT'
+[!] 跨架构构建需要 QEMU 模拟支持，当前 Docker 里未就绪。二选一：
+    1) QEMU（通用，慢 3~5 倍）：
+         docker run --privileged --rm tonistiigi/binfmt --install amd64
+    2) Rosetta（仅 macOS，快很多；需重启 colima）：
+         colima stop && colima start --vz-rosetta
+HINT
+    exit 1
+  fi
+fi
+
 IMAGE="wflan-linux-builder:${ARCH}"
 # debian:10 = glibc 2.28 基线；Dockerfile 会自动为 arm64 换 Dart SDK / precache 引擎
 BASE_IMAGE="debian:10"
@@ -93,7 +117,7 @@ log() { printf '\033[1;34m[linux-docker]\033[0m %s\n' "$*"; }
 # ---------------------------------------------------------------- 构建镜像
 if [[ "$REBUILD" == "1" ]] || ! docker image inspect "$IMAGE" >/dev/null 2>&1; then
   log "构建构建镜像 ${IMAGE}（首次约 5~10 分钟：apt 依赖 + Flutter SDK + CMake）"
-  BUILD_ARGS=(--build-arg BASE_IMAGE="$BASE_IMAGE" --build-arg DISTRO="$DISTRO")
+  BUILD_ARGS=(--platform "${DOCKER_PLATFORM}" --build-arg BASE_IMAGE="$BASE_IMAGE" --build-arg DISTRO="$DISTRO")
   [[ -n "$CMAKE_BASE_URL" ]] && BUILD_ARGS+=(--build-arg CMAKE_BASE_URL="$CMAKE_BASE_URL")
   [[ -n "$FLUTTER_STORAGE_BASE_URL" ]] && BUILD_ARGS+=(--build-arg FLUTTER_STORAGE_BASE_URL="$FLUTTER_STORAGE_BASE_URL")
   [[ -n "$PUB_HOSTED_URL" ]] && BUILD_ARGS+=(--build-arg PUB_HOSTED_URL="$PUB_HOSTED_URL")
@@ -124,6 +148,9 @@ log "架构：${ARCH}  基础镜像：${BASE_IMAGE}（原生构建，无 QEMU）
 [[ -n "$FLUTTER_STORAGE_BASE_URL" ]] && log "Flutter SDK 镜像：${FLUTTER_STORAGE_BASE_URL}"
 [[ -n "$PUB_HOSTED_URL" ]] && log "pub 镜像：${PUB_HOSTED_URL}"
 [[ -n "$HTTPS_PROXY$HTTP_PROXY" ]] && log "使用 HTTP(S) 代理（地址取自环境变量，不写入仓库）"
+if [[ "$CROSS_ARCH" == "1" ]]; then
+  log "跨架构构建：${HOST_ARCH} 宿主机 → ${ARCH} 目标（QEMU/Rosetta 模拟，编译约慢 3~5 倍）"
+fi
 
 RUN_ENV=(-e FLUTTER_SUPPRESS_ANALYTICS=true -e GITHUB_PROXY="${GITHUB_PROXY}")
 [[ -n "$PUB_HOSTED_URL" ]] && RUN_ENV+=(-e PUB_HOSTED_URL="$PUB_HOSTED_URL")
@@ -138,6 +165,7 @@ cp pubspec.lock "$LOCK_BACKUP"
 
 set +e
 docker run --rm \
+  --platform "${DOCKER_PLATFORM}" \
   -v "$ROOT":/src \
   -v "wflan-pub-cache-${ARCH}":/root/.pub-cache \
   "${RUN_ENV[@]}" \
@@ -157,7 +185,7 @@ fi
 # 容器以 root 写入挂载目录时（部分 Docker 后端会把文件属主映射成 root），修回当前用户
 if [[ "$(uname -s)" == "Linux" ]] && command -v id >/dev/null 2>&1; then
   if find dist build -maxdepth 1 -user root 2>/dev/null | head -1 | grep -q .; then
-    docker run --rm -v "$ROOT":/src "$IMAGE" \
+    docker run --rm --platform "${DOCKER_PLATFORM}" -v "$ROOT":/src "$IMAGE" \
       chown -R "$(id -u):$(id -g)" /src/dist /src/build 2>/dev/null || true
   fi
 fi
