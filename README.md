@@ -178,25 +178,17 @@ CI 也可以用环境变量：`export WFLANCHAT_KEY_PROPERTIES=/abs/path/android
 安装包支持英文、简体中文、繁体中文、日语、韩语、德语、法语、西班牙语、巴西葡萄牙语、俄语、阿拉伯语共 11 种语言，并包含 flameshot 截图工具及其 Qt 运行依赖、GPL 许可声明，以及 VC++ 运行时缺失检测和静默安装逻辑。
 
 1. 安装 [Inno Setup 6](https://jrsoftware.org/isdl.php)，确保可以调用 `ISCC.exe`。
-2. 构建 Windows Release：
+2. 在 Git Bash 中一键构建 Windows Release 并生成安装包：
 
    ```bash
-   flutter build windows --release
+   bash tool/build_windows_installer.sh
    ```
 
-3. 生成安装包：
+   脚本会从 `pubspec.yaml` 读取版本号，并自动查找 PATH、默认安装目录及 `$HOME/Tools/InnoSetup6/` 下的 Inno Setup。其他位置可通过 `ISCC` 环境变量指定编译器路径。
 
-   ```bash
-   # ISCC.exe 已加入 PATH 时
-   iscc windows\packaging\setup.iss
+3. 安装包输出到 `build/installer/WFLanChat-Setup-<版本>.exe`。默认安装到当前用户目录，无需管理员权限，用户也可在安装界面选择为所有用户安装。
 
-   # 本机便携版 Inno Setup（Git Bash）
-   "$HOME/Tools/InnoSetup6/ISCC.exe" "windows/packaging/setup.iss"
-   ```
-
-4. 安装包输出到 `build/installer/WFLanChat-Setup-<版本>.exe`。默认安装到当前用户目录，无需管理员权限，用户也可在安装界面选择为所有用户安装。
-
-修改应用版本时，需要同步更新 `pubspec.yaml` 的 `version` 和 `windows/packaging/setup.iss` 的 `#define MyAppVersion`，然后重新执行上述构建和打包命令。若 `build/windows/x64/runner/Release/` 已是最新构建产物，可以只重新执行第 3 步。
+也可以分步执行 `flutter build windows --release` 和 `iscc /DMyAppVersion=<版本> windows\packaging\setup.iss`。手动编译且未传入 `/DMyAppVersion` 时，使用 `windows/packaging/setup.iss` 中的默认版本号。
 
 ---
 

@@ -12,8 +12,10 @@
 ; 放入本目录 languages/ 下（来源 jrsoftware/issrc，6.5.0+ 适用）。
 
 #define MyAppName "WFLanChat"
-; 版本号与 pubspec.yaml 的 version 字段保持同步
-#define MyAppVersion "1.0.0"
+; 一键脚本通过 /DMyAppVersion 传入 pubspec.yaml 中的版本号；手动编译时使用这里的默认值
+#ifndef MyAppVersion
+#define MyAppVersion "1.0.1"
+#endif
 #define MyAppPublisher "WFLanChat"
 ; AppId 用于升级/卸载识别，切勿修改
 #define MyAppId "{{2356CCA3-B65E-42DB-8B94-A9C1A68A972D}"
