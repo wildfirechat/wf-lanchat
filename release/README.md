@@ -3,7 +3,7 @@
 本目录用于集中存放每次发版的构建产物，**二进制不入库**（见根目录 `.gitignore`），
 只在发版时打包上传到 Gitee/GitHub 的 Releases 页面。
 
-当前版本：**1.0.1 (build 7)**
+当前版本：**1.0.1 (build 7)**（发布说明见 `RELEASE_NOTES_v1.0.1.md`）
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
@@ -17,8 +17,9 @@
 | Linux amd64 | `linux-amd64/cn.wildfirechat.lanchat_1.0.1-7_amd64.deb` | 标准 deb（x86_64，**银河麒麟 V10 SP1 原生构建**） |
 | Linux amd64 | `linux-amd64/WFLanChat-1.0.1-7-linux-amd64.tar.gz` | 免安装（x86_64，原生构建） |
 | Linux amd64 | `linux-amd64/WFLanChat-1.0.1-linux-amd64.AppImage` | AppImage（x86_64，原生构建） |
-| Windows | `WFLanChat-Setup-1.0.1.exe` | Inno Setup 安装程序（11 种语言，含 flameshot 与 VC 运行时检测） |
-| 校验 | `SHA256SUMS.txt`、`android/android-SHA256SUMS.txt`、`linux-arm64/linux-arm64-SHA256SUMS.txt`、`linux-amd64/linux-amd64-SHA256SUMS.txt` | SHA-256 校验和 |
+| Windows | `windows/WFLanChat-Setup-1.0.1.exe` | Inno Setup 安装程序（11 种语言，含 flameshot 与 VC 运行时检测） |
+| 校验 | `SHA256SUMS.txt`、`android/android-SHA256SUMS.txt`、`linux-arm64/linux-arm64-SHA256SUMS.txt`、`linux-amd64/linux-amd64-SHA256SUMS.txt`、`windows/SHA256SUMS.txt` | SHA-256 校验和 |
+| 发布说明 | `RELEASE_NOTES_v1.0.1.md` | 与 `docs/release-notes/v1.0.1.md` 相同，用于粘贴到 Release 页面 |
 
 ## 构建命令
 
